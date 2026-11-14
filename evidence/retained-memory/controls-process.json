@@ -1,0 +1,6 @@
+{
+  "status": 0,
+  "signal": null,
+  "stdout": "{\"passed\":true,\"controls\":17,\"snapshotsChecked\":340,\"output\":\"/home/uzo/Desktop/isolines/algorithm_improvement_notes/ambiguity_resolution/results/looplook-retained-memory-20261107/controls.json\"}\n",
+  "stderr": ""
+}

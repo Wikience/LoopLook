@@ -1,0 +1,11 @@
+{
+    "_ARRAY_DIMENSIONS": [
+        "time",
+        "latitude",
+        "longitude"
+    ],
+    "long_name": "Surface pressure",
+    "short_name": "sp",
+    "standard_name": "surface_air_pressure",
+    "units": "Pa"
+}

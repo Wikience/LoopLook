@@ -1,0 +1,294 @@
+{
+  "completedAt": "2026-11-07T01:57:45.561Z",
+  "scope": "Completed-field Case 3 diagnostic; not an incremental acceptance-policy change",
+  "input": "dataset/two/sp.csv",
+  "inputHash": "a15b0a33c1a09033ba18bf1377af2253d1f1879ad8a528657c46ed7b80eb4efe",
+  "rows": 721,
+  "cols": 1440,
+  "missingSamples": 0,
+  "levelPa": 101344.55,
+  "nodeVersion": "v24.15.0",
+  "jstsVersion": "2.7.1 (16652a2)",
+  "sourceHashes": {
+    "algorithm_improvement_notes/ambiguity_resolution/scripts/evaluate_looplook_case3.js": "3c9df7b101dfa24dedf619c61440bb841796fb5fdcf7bb3e61dc3fdd8e323570",
+    "algorithm_improvement_notes/ambiguity_resolution/figures/looplook_unresolved_cases_data.json": "a999c14eb084aa90a75b65fa6c14bd94a2754d3ff6f0eed70a93e8821e4c6a1a",
+    "dataset/two/sp.csv": "a15b0a33c1a09033ba18bf1377af2253d1f1879ad8a528657c46ed7b80eb4efe",
+    "src/core/conrec.js": "15eab1046abf49278b42988010b16fa7ba4d19ff76ea55df259fba5e70ac25e8",
+    "algorithm_improvement_notes/ambiguity_resolution/scripts/full_grid_evaluation.js": "9079d975ce16bd36f1c5c84a8bfa49b37d29c83c4aec0372fa50edc1202eed65",
+    "src/algorithms/standard/full-grid-polygon-reference.js": "b9888410b942c0a792cdf688bcded2dba985a13f7caec67c4f70054b3ede0873",
+    "node_modules/@turf/jsts/node_modules/jsts/dist/jsts.min.js": "0939cf5f65b3bf71bd1f3c16257ad8267a59ff97a1d1d2ea5d09cfc1a62db5f0",
+    "algorithm_improvement_notes/ambiguity_resolution/scripts/evaluate_polygonization.js": "71b11b13ca79d3cd2bf561c359f059edb5ae17c397fb21ecaf4b03f2c4f31f14"
+  },
+  "groupEdges": 58,
+  "fullGridJstsBoundaryMatches": [
+    1,
+    1,
+    1
+  ],
+  "individualValidity": [
+    {
+      "valid": true,
+      "reason": null
+    },
+    {
+      "valid": true,
+      "reason": null
+    },
+    {
+      "valid": true,
+      "reason": null
+    }
+  ],
+  "selections": {
+    "A": {
+      "rings": 1,
+      "uniqueEdges": 8,
+      "duplicateEdgeOccurrences": 0,
+      "omittedGroupEdges": 50,
+      "inventedGroupEdges": 0,
+      "areaGridSquared": 1.3589285714285815,
+      "multiPolygon": {
+        "valid": true,
+        "reason": null
+      }
+    },
+    "B": {
+      "rings": 1,
+      "uniqueEdges": 13,
+      "duplicateEdgeOccurrences": 0,
+      "omittedGroupEdges": 45,
+      "inventedGroupEdges": 0,
+      "areaGridSquared": 1.8770686456400785,
+      "multiPolygon": {
+        "valid": true,
+        "reason": null
+      }
+    },
+    "C": {
+      "rings": 1,
+      "uniqueEdges": 45,
+      "duplicateEdgeOccurrences": 0,
+      "omittedGroupEdges": 13,
+      "inventedGroupEdges": 0,
+      "areaGridSquared": 15.675957485769377,
+      "multiPolygon": {
+        "valid": true,
+        "reason": null
+      }
+    },
+    "AB": {
+      "rings": 2,
+      "uniqueEdges": 19,
+      "duplicateEdgeOccurrences": 2,
+      "omittedGroupEdges": 39,
+      "inventedGroupEdges": 0,
+      "areaGridSquared": 3.23599721706866,
+      "multiPolygon": {
+        "valid": false,
+        "reason": "Self-intersection"
+      }
+    },
+    "AC": {
+      "rings": 2,
+      "uniqueEdges": 47,
+      "duplicateEdgeOccurrences": 6,
+      "omittedGroupEdges": 11,
+      "inventedGroupEdges": 0,
+      "areaGridSquared": 17.03488605719796,
+      "multiPolygon": {
+        "valid": false,
+        "reason": "Self-intersection"
+      }
+    },
+    "BC": {
+      "rings": 2,
+      "uniqueEdges": 58,
+      "duplicateEdgeOccurrences": 0,
+      "omittedGroupEdges": 0,
+      "inventedGroupEdges": 0,
+      "areaGridSquared": 17.553026131409457,
+      "multiPolygon": {
+        "valid": true,
+        "reason": null
+      }
+    },
+    "ABC": {
+      "rings": 3,
+      "uniqueEdges": 58,
+      "duplicateEdgeOccurrences": 8,
+      "omittedGroupEdges": 0,
+      "inventedGroupEdges": 0,
+      "areaGridSquared": 18.911954702838038,
+      "multiPolygon": {
+        "valid": false,
+        "reason": "Self-intersection"
+      }
+    }
+  },
+  "exactEdgeCovers": [
+    "BC"
+  ],
+  "pairwise": [
+    {
+      "pair": "AB",
+      "sharedEdges": 2,
+      "intersectionArea": 0,
+      "intersection": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              947,
+              364
+            ],
+            [
+              947.5,
+              363.5
+            ]
+          ],
+          [
+            [
+              947.5,
+              363.5
+            ],
+            [
+              948,
+              363
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "pair": "AC",
+      "sharedEdges": 6,
+      "intersectionArea": 0,
+      "intersection": {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              948,
+              363
+            ],
+            [
+              948.2857142857143,
+              363.7142857142857
+            ]
+          ],
+          [
+            [
+              948.2857142857143,
+              363.7142857142857
+            ],
+            [
+              948.375,
+              364
+            ]
+          ],
+          [
+            [
+              948.375,
+              364
+            ],
+            [
+              948.4,
+              364.4
+            ]
+          ],
+          [
+            [
+              948.4,
+              364.4
+            ],
+            [
+              948,
+              364.75
+            ]
+          ],
+          [
+            [
+              948,
+              364.75
+            ],
+            [
+              947.5,
+              364.5
+            ]
+          ],
+          [
+            [
+              947.5,
+              364.5
+            ],
+            [
+              947,
+              364
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "pair": "BC",
+      "sharedEdges": 0,
+      "intersectionArea": 0,
+      "intersection": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            947,
+            364
+          ],
+          [
+            948,
+            363
+          ]
+        ]
+      }
+    }
+  ],
+  "scalar": {
+    "model": "Affine interpolation in four arithmetic-mean centre triangles per cell",
+    "coverage": "All triangles covering the candidate bounding box plus one-cell margin; polygon/half-triangle area intersections, not sparse probes",
+    "bounds": [
+      945,
+      360,
+      954,
+      367
+    ],
+    "triangles": 252,
+    "areaUnits": "grid-coordinate squared",
+    "areaTolerance": 1e-8,
+    "coordinateSnapping": false,
+    "candidates": {
+      "A": {
+        "area": 1.3589285714285815,
+        "aboveArea": 1.3589285714285815,
+        "belowArea": 0,
+        "onLevelArea": 0,
+        "reconciliationError": 0
+      },
+      "B": {
+        "area": 1.8770686456400785,
+        "aboveArea": 0,
+        "belowArea": 1.8770686456400785,
+        "onLevelArea": 0,
+        "reconciliationError": 0
+      },
+      "C": {
+        "area": 15.675957485769377,
+        "aboveArea": 0,
+        "belowArea": 15.675957485769372,
+        "onLevelArea": 0,
+        "reconciliationError": 5.329070518200751e-15
+      }
+    }
+  },
+  "limitations": [
+    "Floating-point geometric overlays, not a symbolic proof or independent physical ground truth.",
+    "B+C is justified for below-level regions; A is a valid above-level region, not a spurious contour.",
+    "Completed-field support does not authorize early commitment before supporting tiles arrive.",
+    "One audited conflict component does not establish a universal shared-edge selection rule."
+  ]
+}

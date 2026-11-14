@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LoopLook — An interactive isoline primer</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%2324745e' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%2324745e'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./playground.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="./index.html" aria-label="LoopLook home"
+        ><span class="brand-mark">◎</span> LoopLook<span class="wordmark-note"
+          >FIELD NOTES</span
+        ></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="./index.html" data-page="primer">The primer</a
+        ><a href="./playground.html" data-page="lab"
+          >Playground <span>↗</span></a
+        ><a href="./notes.html" data-page="notes">Research notes</a>
+      </nav>
+    </header>
+    <main id="primer" hidden>
+      <article class="article">
+        <div class="eyebrow">
+          AN INTERACTIVE PRIMER <span>01 / ISOLINES</span>
+        </div>
+        <h1>Finding the line.<br /><em>Keeping the possibilities.</em></h1>
+        <p class="dek">
+          How do you build a contour when the rest of the map hasn't arrived
+          yet? A hands-on guide to cells, tiles and the unfinished paths between
+          them.
+        </p>
+        <div class="byline">
+          Uzochukwu Onyekwelu <span>·</span> LoopLook research companion
+          <span>·</span> Start here, then experiment
+        </div>
+        <div class="article-layout">
+          <aside class="contents">
+            <span class="eyebrow">ON THIS PAGE</span
+            ><a href="#values">01 &nbsp; From values to a line</a
+            ><a href="#tiles">02 &nbsp; A map in pieces</a
+            ><a href="#choices">03 &nbsp; More than one way</a
+            ><a href="#meaning">04 &nbsp; A loop is not enough</a
+            ><a href="#try">05 &nbsp; Try the real engine</a>
+          </aside>
+          <div class="prose">
+            <section id="values">
+              <div class="section-number">01 / THE BUILDING BLOCK</div>
+              <h2>From values to a line.</h2>
+              <p>
+                An isoline connects locations with the same scalar value:
+                pressure, elevation or temperature. We know the values at grid
+                samples, but we need to find where the chosen level passes
+                <em>between</em> them.
+              </p>
+              <p>
+                Our extractor is CONREC. It adds the arithmetic-mean centre to a
+                cell, splits the square into four triangles and intersects each
+                triangle with the level. This is not the same interpolation
+                model as bilinear marching squares.
+              </p>
+              <div class="cell-demo">
+                <div class="demo-heading">
+                  <span class="eyebrow">LIVE CELL EXPLORER</span
+                  ><span class="live-dot">Actual CONREC</span>
+                </div>
+                <svg
+                  id="cell-svg"
+                  viewBox="0 0 460 260"
+                  role="img"
+                  aria-label="A cell split into four triangles with interpolated contour segments"
+                ></svg>
+                <div class="cell-controls">
+                  <label
+                    >Contour level <output id="cell-level-value">0.50</output
+                    ><input
+                      id="cell-level"
+                      type="range"
+                      min="-1"
+                      max="1"
+                      step="0.05"
+                      value="0.5" /></label
+                  ><label
+                    >Top-left value <output id="cell-corner-value">1.00</output
+                    ><input
+                      id="cell-corner"
+                      type="range"
+                      min="-1"
+                      max="1"
+                      step="0.05"
+                      value="1"
+                  /></label>
+                </div>
+                <p id="cell-explanation" class="caption" aria-live="polite"></p>
+              </div>
+              <p class="try-note">
+                <strong>Try this:</strong> move the contour level through zero.
+                With alternating corner signs, the centre itself lies on the
+                level. A junction can appear; choosing how to walk through it is
+                a different problem from extracting its segments.
+              </p>
+            </section>
+            <section id="tiles">
+              <div class="section-number">02 / INCOMPLETE CONTEXT</div>
+              <h2>A map arrives in pieces.</h2>
+              <p>
+                Web maps receive tiles independently. A contour ending near a
+                tile edge might be unfinished because its neighbour is
+                absent—not because the field ends there.
+              </p>
+              <p>
+                The tile builder uses one sample of
+                <strong>real neighbouring context</strong>. A whole cell belongs
+                to the tile containing its top-left sample. If a required sample
+                is unavailable, that cell waits. There is no invented bridge,
+                clipped contour or copied edge value.
+              </p>
+              <a class="inline-experiment" href="./playground.html?example=msl"
+                ><span class="mini-tiles" aria-hidden="true">▦</span
+                ><span
+                  ><strong>Watch the tiles arrive</strong
+                  ><small
+                    >Step through ERA5 mean sea-level pressure tiles.</small
+                  ></span
+                ><span>↗</span></a
+              >
+            </section>
+            <section id="choices">
+              <div class="section-number">03 / DEFERRED CHOICES</div>
+              <h2>More than one way forward.</h2>
+              <p>
+                When a path reaches several eligible continuations, LoopLook can
+                retain alternative versions. They share their earlier history. A
+                later return to an earlier vertex reveals a candidate loop.
+              </p>
+              <p>
+                Extracting that loop removes its outside tail
+                <em>from that version only</em>. The source segments remain
+                available to other versions. This is the central idea in
+                Professor Ramon Antonio's LoopLook sketch.
+              </p>
+              <a class="inline-experiment" href="./playground.html?example=sp"
+                ><span class="mini-tiles" aria-hidden="true">⑂</span
+                ><span
+                  ><strong>Explore surface pressure</strong
+                  ><small
+                    >Inspect candidates and junctions in the ERA5 field.</small
+                  ></span
+                ><span>↗</span></a
+              >
+              <p class="callout">
+                <strong>A hypothesis, not a guarantee.</strong> Branching
+                explores alternatives; it does not make them scientifically
+                correct. The manuscript's expanded deterministic replay
+                comparison recovers the same accepted boundaries on its six
+                original pressure cases. That result does not establish a
+                boundary-recovery advantage for branching.
+              </p>
+            </section>
+            <section id="meaning">
+              <div class="section-number">04 / SELECTION & ABSTENTION</div>
+              <h2>A loop is not enough.</h2>
+              <p>
+                A geometrically valid ring can still be unsupported by the
+                scalar field or share source edges with competing candidates.
+                The bounded-side convention checks local interior-side evidence
+                for hills <em>and</em> depressions. Unknown or conflicting
+                candidates stay withheld, with their edges retained as residual
+                linework.
+              </p>
+              <p>
+                Before declared tile coverage is complete, accepted rings are
+                provisional. Even afterward, a closed boundary is not a
+                certificate for its entire interior, a shell/hole interpretation
+                or every critical-level ambiguity.
+              </p>
+              <div class="legend-explainer">
+                <span><i class="swatch teal"></i> Accepted boundary</span
+                ><span><i class="swatch gray"></i> Residual source edge</span
+                ><span
+                  ><i class="swatch amber"></i> Competing continuation</span
+                >
+              </div>
+            </section>
+            <section id="try">
+              <div class="section-number">05 / YOUR TURN</div>
+              <h2>Less reading.<br />More experimenting.</h2>
+              <p>
+                Change the arrival order, remove a tile, then restore it.
+                Inspect an amber junction or a candidate boundary to see the
+                engine's actual diagnostics. Export the current geometry—not a
+                pre-rendered animation.
+              </p>
+              <a class="button primary" href="./playground.html"
+                >Open the playground <span>↗</span></a
+              >
+              <p class="caption">
+                Browser interface · Web Worker computation · existing CONREC and
+                persistent LoopLook engines
+              </p>
+            </section>
+          </div>
+        </div>
+      </article>
+    </main>
+    <main id="lab" class="lab" hidden>
+      <div class="lab-title">
+        <div>
+          <div class="eyebrow">THE INTERACTIVE LAB</div>
+          <h1>Isolines, <em>in the making.</em></h1>
+          <p>
+            Arrive. Explore. Revise. Watch the real construction engine at work.
+          </p>
+        </div>
+        <span class="runtime-badge"><span></span> LIVE BROWSER ENGINE</span>
+      </div>
+      <div class="lab-controls">
+        <label
+          >Example<select id="example">
+            <option value="msl">ERA5 MSL pressure</option>
+            <option value="sp">ERA5 surface pressure (SP)</option>
+          </select></label
+        ><label
+          >Arrival order<select id="order">
+            <option value="row">Row-major</option>
+            <option value="reverse">Reverse</option>
+            <option value="shuffle">Seeded shuffle</option>
+          </select></label
+        >
+        <div class="transport">
+          <button id="reset">↺ Reset</button><button id="step">Step →</button
+          ><button id="play" class="primary">▶ Play</button
+          ><button id="finish">Complete arrivals</button>
+        </div>
+      </div>
+      <div id="error" role="alert" hidden></div>
+      <div class="workspace">
+        <section class="drawing-panel">
+          <div class="drawing-toolbar">
+            <span id="coverage" class="coverage">Waiting for source</span>
+            <div class="layers">
+              <label
+                ><input type="checkbox" id="show-field" checked /> Field</label
+              ><label
+                ><input type="checkbox" id="show-segments" checked />
+                Segments</label
+              ><label
+                ><input type="checkbox" id="show-candidates" />
+                Candidates</label
+              ><label
+                ><input type="checkbox" id="show-forks" checked />
+                Junctions</label
+              >
+            </div>
+          </div>
+          <div class="plot-wrap">
+            <svg
+              id="plot"
+              viewBox="0 0 900 570"
+              role="img"
+              aria-label="Incremental contour field. Select a tile, ring, or junction for inspection."
+            ></svg>
+            <div id="empty-hint">
+              <span>▦</span><strong>The field is waiting.</strong
+              ><small>Press Step to deliver the first tile.</small>
+            </div>
+          </div>
+          <div class="plot-footer">
+            <span><i class="swatch teal"></i> Accepted</span
+            ><span><i class="swatch gray"></i> Residual</span
+            ><span><i class="swatch amber"></i> Junction</span
+            ><span class="axis-note">Grid coordinates · open boundaries</span>
+          </div>
+        </section>
+        <aside class="inspector">
+          <div class="inspector-head">
+            <span class="eyebrow">OBSERVATION DESK</span
+            ><span id="revision">00</span>
+          </div>
+          <div class="stats">
+            <div>
+              <strong id="tile-count">0 / 15</strong
+              ><span id="source-label">tiles received</span>
+            </div>
+            <div>
+              <strong id="ring-count">0</strong><span>accepted boundaries</span>
+            </div>
+            <div>
+              <strong id="edge-count">0</strong><span>residual edges</span>
+            </div>
+            <div>
+              <strong id="version-count">0</strong
+              ><span>live path versions</span>
+            </div>
+          </div>
+          <div class="integrity" id="integrity">Source accounting pending</div>
+          <div id="inspection">
+            <h3>Read the construction.</h3>
+            <p>
+              Select a tile to inspect or change it. Select an amber junction to
+              see its eligible outgoing segments. Candidate boundaries are
+              listed below.
+            </p>
+          </div>
+          <div class="tile-actions">
+            <label id="tile-selector-label"
+              >Source tile<select id="tile-select"></select
+            ></label>
+            <div>
+              <button id="replace">Raise values</button
+              ><button id="evict">Evict</button
+              ><button id="restore">Restore</button>
+            </div>
+          </div>
+          <div class="candidate-heading">
+            <h3>Candidate boundaries</h3>
+            <span id="candidate-count">0</span>
+          </div>
+          <div id="candidate-list" class="candidate-list"></div>
+          <button id="download" class="download">
+            ↓ Export current GeoJSON
+          </button>
+        </aside>
+      </div>
+      <div class="event-strip" aria-live="polite">
+        <span id="event-number">STEP 00</span>
+        <p id="event-message">Starting the browser engine…</p>
+        <span id="progress-text">0%</span>
+      </div>
+      <div class="progress-track"><div id="progress"></div></div>
+      <div class="lab-footnotes">
+        <p id="provenance"></p>
+        <p>
+          <strong>Reading the result.</strong> Teal rings are accepted
+          boundaries, not certified scalar regions. Missing support and
+          unresolved geometry remain gray. Both ERA5 fields use bounded-side
+          evidence.
+          <a href="./notes.html">Methods & limitations ↗</a>
+        </p>
+      </div>
+    </main>
+    <main id="notes" hidden>
+      <article class="article notes">
+        <div class="eyebrow">RESEARCH COMPANION / METHODS</div>
+        <h1>What this shows.<br /><em>What it doesn't.</em></h1>
+        <div class="prose">
+          <h2>A real engine, not a movie.</h2>
+          <p>
+            Every Step, replacement, eviction and restoration calls the
+            repository's existing persistent LoopLook implementation. Numeric
+            examples go through <code>TopologyAwareStripBuilder</code> with
+            <code>assemblyMode: 'looplook'</code>, whole-cell ownership and real
+            neighbouring samples. No closures are drawn by the interface unless
+            returned by the engine.
+          </p>
+          <h2>Two ERA5 pressure fields.</h2>
+          <ul>
+            <li>
+              <strong>Mean sea-level pressure (MSL):</strong> pressure reduced
+              to mean sea level, displayed at 101194.7475 Pa. The source is the
+              repository's <code>src/tools/visualize/msl.csv</code>.
+            </li>
+            <li>
+              <strong>Surface pressure (SP):</strong> pressure at the surface,
+              displayed at 95000 Pa. Unlike MSL, this field reflects the lower
+              pressure of elevated terrain. The source is
+              <code>dataset/two/sp.csv</code>.
+            </li>
+          </ul>
+          <p>
+            Both examples use 46 × 90 point samples, taken at stride 16 from 721
+            × 1440 CSV grids. There is no averaging or filling. These reduced
+            grids need not preserve original critical-level junctions and are
+            not the paper's original-resolution benchmarks.
+          </p>
+          <h2>How to reproduce.</h2>
+          <pre><code>npm ci
+npm run build:playground
+# Publish the contents of build/playground/ to GitHub Pages
+npm run playground
+# Local static preview: http://localhost:4173</code></pre>
+          <p>
+            All computation runs on your device in a browser Web Worker. Node.js
+            is needed only to build the static files, not to host or use them.
+            There are no API calls, CDN libraries, map-tile requests or external
+            fonts. Each tab owns its construction state; reloading resets it.
+            This demo is not a browser performance benchmark.
+          </p>
+          <h2>Interpretation matters.</h2>
+          <p>
+            Branching is a supervisor-proposed mechanism for deferred
+            continuation. It is related to branching search and
+            multiple-hypothesis tracking, but those analogies do not establish
+            its origin or necessity. The manuscript reports a null
+            accepted-boundary ablation for no-branch replay on the six original
+            pressure cases. This interface does not claim to overturn that
+            result.
+          </p>
+          <p>
+            Accepted boundaries are provisional before declared tile completion.
+            Completion of tile presence is not proof of finite-data
+            completeness. Unknown evidence and shared-edge conflicts can prevent
+            acceptance; residual source edges remain visible. General shell/hole
+            interpretation and automatic shared-edge decomposition are not
+            supplied by this demo.
+          </p>
+          <h2>Source trail.</h2>
+          <p>
+            <code>src/tools/playground/</code> contains this companion. The
+            engine lives in <code>src/core/incrementalLoopLook.js</code>; scalar
+            selection in <code>src/core/loopLookEvidence.js</code>; extraction
+            in <code>src/core/conrec.js</code>. The accompanying manuscript is
+            <code
+              >algorithm_improvement_notes/ambiguity_resolution/looplook_manuscript.tex</code
+            >.
+          </p>
+          <p>
+            Dataset:
+            <a href="https://doi.org/10.24381/cds.adbb2d47"
+              >C3S ERA5 hourly single-level data</a
+            >. The bundled sample records its source-file SHA-256; the original
+            MSL export timestamp remains unverified. CONREC:
+            <a href="https://paulbourke.net/papers/conrec/">Paul Bourke, 1987</a
+            >.
+          </p>
+          <a class="button primary" href="./playground.html"
+            >Back to the playground ↗</a
+          >
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark" href="./index.html">◎ LoopLook</a>
+      <p>
+        A research companion for incremental isoline construction.<br />Explore
+        the mechanism. Keep the limitations in view.
+      </p>
+      <a href="./notes.html">Methods & source ↗</a>
+    </footer>
+  </body>
+</html>

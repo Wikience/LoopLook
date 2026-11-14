@@ -1,0 +1,1238 @@
+{
+  "completedAt": "2026-11-05T18:49:57.600Z",
+  "source": "/home/uzo/Desktop/isolines/algorithm_improvement_notes/ambiguity_resolution/results/looplook-matched-20261105-v3",
+  "observations": 1368,
+  "methodSnapshots": 5472,
+  "integratedEqual": 1368,
+  "rereadPublications": 5472,
+  "methods": {
+    "persistent": {
+      "invalid": 0,
+      "nativeMissingEdges": 0,
+      "nativeAddedEdges": 0,
+      "resourceLimited": 0,
+      "differingStates": 0,
+      "scalarSamples": {
+        "opposite": 218424
+      },
+      "duplicateEdgeOccurrences": 0,
+      "maxLengthDifference": 3.055902197957039e-10
+    },
+    "replay": {
+      "invalid": 0,
+      "nativeMissingEdges": 0,
+      "nativeAddedEdges": 0,
+      "resourceLimited": 0,
+      "differingStates": 0,
+      "scalarSamples": {
+        "opposite": 218424
+      },
+      "duplicateEdgeOccurrences": 0,
+      "maxLengthDifference": 4.4019543565809727e-10
+    },
+    "high-left": {
+      "invalid": 475,
+      "nativeMissingEdges": 0,
+      "nativeAddedEdges": 0,
+      "resourceLimited": 0,
+      "differingStates": 467,
+      "scalarSamples": {
+        "opposite": 218304
+      },
+      "duplicateEdgeOccurrences": 0,
+      "maxLengthDifference": 4.147295840084553e-10
+    },
+    "jsts": {
+      "invalid": 0,
+      "nativeMissingEdges": 0,
+      "nativeAddedEdges": 0,
+      "resourceLimited": 0,
+      "differingStates": 317,
+      "scalarSamples": {
+        "opposite": 218424
+      },
+      "duplicateEdgeOccurrences": 1295847,
+      "maxLengthDifference": 4.729372449219227e-10
+    }
+  },
+  "finals": [
+    {
+      "dataset": "msl",
+      "level": 101194.7475,
+      "methods": {
+        "persistent": {
+          "rings": 198,
+          "polygons": 198,
+          "invalid": 0,
+          "shared": 198,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 198
+          },
+          "nativeCounts": {
+            "polygons": 198,
+            "residual": 29710
+          }
+        },
+        "replay": {
+          "rings": 198,
+          "polygons": 198,
+          "invalid": 0,
+          "shared": 198,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 198
+          },
+          "nativeCounts": {
+            "polygons": 198,
+            "residual": 29710
+          }
+        },
+        "high-left": {
+          "rings": 197,
+          "polygons": 197,
+          "invalid": 1,
+          "shared": 196,
+          "persistentOnly": 2,
+          "nativeOnly": 1,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 197,
+            "unclosed": 5,
+            "discarded": 0
+          }
+        },
+        "jsts": {
+          "rings": 198,
+          "polygons": 198,
+          "invalid": 0,
+          "shared": 198,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 198,
+            "dangles": 29710,
+            "cutEdges": 0,
+            "invalidRingLines": 0
+          }
+        }
+      }
+    },
+    {
+      "dataset": "msl",
+      "level": 100734.56,
+      "methods": {
+        "persistent": {
+          "rings": 104,
+          "polygons": 104,
+          "invalid": 0,
+          "shared": 104,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 104
+          },
+          "nativeCounts": {
+            "polygons": 104,
+            "residual": 17795
+          }
+        },
+        "replay": {
+          "rings": 104,
+          "polygons": 104,
+          "invalid": 0,
+          "shared": 104,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 104
+          },
+          "nativeCounts": {
+            "polygons": 104,
+            "residual": 17795
+          }
+        },
+        "high-left": {
+          "rings": 104,
+          "polygons": 104,
+          "invalid": 0,
+          "shared": 104,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 104,
+            "unclosed": 6,
+            "discarded": 0
+          }
+        },
+        "jsts": {
+          "rings": 104,
+          "polygons": 104,
+          "invalid": 0,
+          "shared": 104,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 104,
+            "dangles": 17795,
+            "cutEdges": 0,
+            "invalidRingLines": 0
+          }
+        }
+      }
+    },
+    {
+      "dataset": "msl",
+      "level": 101598.81,
+      "methods": {
+        "persistent": {
+          "rings": 161,
+          "polygons": 161,
+          "invalid": 0,
+          "shared": 161,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 161
+          },
+          "nativeCounts": {
+            "polygons": 161,
+            "residual": 24013
+          }
+        },
+        "replay": {
+          "rings": 161,
+          "polygons": 161,
+          "invalid": 0,
+          "shared": 161,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 161
+          },
+          "nativeCounts": {
+            "polygons": 161,
+            "residual": 24013
+          }
+        },
+        "high-left": {
+          "rings": 161,
+          "polygons": 161,
+          "invalid": 0,
+          "shared": 161,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 161,
+            "unclosed": 5,
+            "discarded": 0
+          }
+        },
+        "jsts": {
+          "rings": 161,
+          "polygons": 161,
+          "invalid": 0,
+          "shared": 161,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 161,
+            "dangles": 24013,
+            "cutEdges": 0,
+            "invalidRingLines": 0
+          }
+        }
+      }
+    },
+    {
+      "dataset": "sp",
+      "level": 100551.55,
+      "methods": {
+        "persistent": {
+          "rings": 494,
+          "polygons": 494,
+          "invalid": 0,
+          "shared": 494,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 494,
+            "scalar-unknown": 1
+          },
+          "nativeCounts": {
+            "polygons": 494,
+            "residual": 39366
+          }
+        },
+        "replay": {
+          "rings": 494,
+          "polygons": 494,
+          "invalid": 0,
+          "shared": 494,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 494,
+            "scalar-unknown": 1
+          },
+          "nativeCounts": {
+            "polygons": 494,
+            "residual": 39366
+          }
+        },
+        "high-left": {
+          "rings": 493,
+          "polygons": 493,
+          "invalid": 1,
+          "shared": 492,
+          "persistentOnly": 2,
+          "nativeOnly": 1,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 493,
+            "unclosed": 23,
+            "discarded": 0
+          }
+        },
+        "jsts": {
+          "rings": 495,
+          "polygons": 495,
+          "invalid": 0,
+          "shared": 494,
+          "persistentOnly": 0,
+          "nativeOnly": 1,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 495,
+            "dangles": 39352,
+            "cutEdges": 0,
+            "invalidRingLines": 0
+          }
+        }
+      }
+    },
+    {
+      "dataset": "sp",
+      "level": 98259.55,
+      "methods": {
+        "persistent": {
+          "rings": 440,
+          "polygons": 440,
+          "invalid": 0,
+          "shared": 440,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 440
+          },
+          "nativeCounts": {
+            "polygons": 440,
+            "residual": 13392
+          }
+        },
+        "replay": {
+          "rings": 440,
+          "polygons": 440,
+          "invalid": 0,
+          "shared": 440,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 440
+          },
+          "nativeCounts": {
+            "polygons": 440,
+            "residual": 13392
+          }
+        },
+        "high-left": {
+          "rings": 440,
+          "polygons": 440,
+          "invalid": 0,
+          "shared": 440,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 440,
+            "unclosed": 14,
+            "discarded": 0
+          }
+        },
+        "jsts": {
+          "rings": 440,
+          "polygons": 440,
+          "invalid": 0,
+          "shared": 440,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 440,
+            "dangles": 13392,
+            "cutEdges": 0,
+            "invalidRingLines": 0
+          }
+        }
+      }
+    },
+    {
+      "dataset": "sp",
+      "level": 101344.55,
+      "methods": {
+        "persistent": {
+          "rings": 907,
+          "polygons": 907,
+          "invalid": 0,
+          "shared": 907,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 907,
+            "scalar-incompatible": 14,
+            "scalar-unknown": 8,
+            "conflicting": 5
+          },
+          "nativeCounts": {
+            "polygons": 907,
+            "residual": 32917
+          }
+        },
+        "replay": {
+          "rings": 907,
+          "polygons": 907,
+          "invalid": 0,
+          "shared": 907,
+          "persistentOnly": 0,
+          "nativeOnly": 0,
+          "statuses": {
+            "accepted": 907,
+            "scalar-incompatible": 14,
+            "scalar-unknown": 8,
+            "conflicting": 5
+          },
+          "nativeCounts": {
+            "polygons": 907,
+            "residual": 32917
+          }
+        },
+        "high-left": {
+          "rings": 906,
+          "polygons": 906,
+          "invalid": 2,
+          "shared": 901,
+          "persistentOnly": 6,
+          "nativeOnly": 5,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 906,
+            "unclosed": 44,
+            "discarded": 2
+          }
+        },
+        "jsts": {
+          "rings": 922,
+          "polygons": 922,
+          "invalid": 0,
+          "shared": 907,
+          "persistentOnly": 0,
+          "nativeOnly": 15,
+          "statuses": null,
+          "nativeCounts": {
+            "polygons": 922,
+            "dangles": 12769,
+            "cutEdges": 553,
+            "invalidRingLines": 0
+          }
+        }
+      }
+    }
+  ],
+  "ablations": {
+    "no-branch": {
+      "observations": 152,
+      "differingStates": 0,
+      "baselineOnly": 0,
+      "variantOnly": 0,
+      "resourceLimited": 0,
+      "invalid": 0
+    },
+    "start-only": {
+      "observations": 152,
+      "differingStates": 0,
+      "baselineOnly": 0,
+      "variantOnly": 0,
+      "resourceLimited": 0,
+      "invalid": 0
+    },
+    "geometry-only": {
+      "observations": 152,
+      "differingStates": 49,
+      "baselineOnly": 0,
+      "variantOnly": 49,
+      "resourceLimited": 0,
+      "invalid": 0
+    },
+    "above-sector": {
+      "observations": 152,
+      "differingStates": 124,
+      "baselineOnly": 248,
+      "variantOnly": 0,
+      "resourceLimited": 0,
+      "invalid": 0
+    }
+  },
+  "costs": [
+    {
+      "dataset": "msl",
+      "level": 101194.7475,
+      "method": "persistent",
+      "assemblyMedian": 17445.541113999967,
+      "assemblyRange": [
+        15388.445369999969,
+        20187.271307
+      ],
+      "publicationMedian": 8630.329627999989,
+      "publicationRange": [
+        6904.481398999975,
+        9281.018367000011
+      ],
+      "combinedMedian": 26075.870741999955,
+      "combinedRange": [
+        22292.926768999943,
+        29468.28967400001
+      ],
+      "arrivalP50": 224.64719849999892,
+      "arrivalP95": 406.6845649999959,
+      "observedRssMiB": [
+        1318.26953125,
+        1433.0859375
+      ],
+      "lifetimeRssMiB": [
+        1358.6328125,
+        1447.8046875
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 101194.7475,
+      "method": "replay",
+      "assemblyMedian": 25038.580760000033,
+      "assemblyRange": [
+        23937.12517699995,
+        30339.26224900003
+      ],
+      "publicationMedian": 6710.230298999981,
+      "publicationRange": [
+        6585.277468000011,
+        8246.341054000055
+      ],
+      "combinedMedian": 31748.811059000014,
+      "combinedRange": [
+        30522.402644999962,
+        38585.60330300008
+      ],
+      "arrivalP50": 373.92669450000176,
+      "arrivalP95": 620.6233349999966,
+      "observedRssMiB": [
+        1124.96484375,
+        1197.96875
+      ],
+      "lifetimeRssMiB": [
+        1141.06640625,
+        1209.66015625
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 101194.7475,
+      "method": "high-left",
+      "assemblyMedian": 32989.149388000034,
+      "assemblyRange": [
+        26232.70465500001,
+        34280.080387000045
+      ],
+      "publicationMedian": 7262.148298,
+      "publicationRange": [
+        5984.306634999994,
+        7929.382377000016
+      ],
+      "combinedMedian": 40251.297686000034,
+      "combinedRange": [
+        32217.011290000002,
+        42209.46276400006
+      ],
+      "arrivalP50": 423.6727615000018,
+      "arrivalP95": 725.249695999999,
+      "observedRssMiB": [
+        1051.3828125,
+        1072.84375
+      ],
+      "lifetimeRssMiB": [
+        1060.48828125,
+        1082.59375
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 101194.7475,
+      "method": "jsts",
+      "assemblyMedian": 23447.028191000012,
+      "assemblyRange": [
+        18735.733694000013,
+        24690.298597999987
+      ],
+      "publicationMedian": 8754.833773000053,
+      "publicationRange": [
+        7027.2415189999665,
+        9807.603701
+      ],
+      "combinedMedian": 32201.861964000065,
+      "combinedRange": [
+        25762.97521299998,
+        34497.90229899999
+      ],
+      "arrivalP50": 310.65529900000183,
+      "arrivalP95": 499.4901269999973,
+      "observedRssMiB": [
+        1229.0625,
+        1305.08203125
+      ],
+      "lifetimeRssMiB": [
+        1242.109375,
+        1312.15234375
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 100734.56,
+      "method": "persistent",
+      "assemblyMedian": 10730.851812000008,
+      "assemblyRange": [
+        10551.738179000014,
+        10974.480822999998
+      ],
+      "publicationMedian": 4724.183125,
+      "publicationRange": [
+        4654.6453059999985,
+        4765.421895000032
+      ],
+      "combinedMedian": 15455.034937000008,
+      "combinedRange": [
+        15206.383485000013,
+        15739.90271800003
+      ],
+      "arrivalP50": 119.65273400000115,
+      "arrivalP95": 264.13995799999975,
+      "observedRssMiB": [
+        1027.51953125,
+        1037.94140625
+      ],
+      "lifetimeRssMiB": [
+        1049.59375,
+        1062.28125
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 100734.56,
+      "method": "replay",
+      "assemblyMedian": 17939.187436999993,
+      "assemblyRange": [
+        17897.52512700001,
+        20502.365437
+      ],
+      "publicationMedian": 4664.784620999988,
+      "publicationRange": [
+        4599.816844000001,
+        5475.281361000023
+      ],
+      "combinedMedian": 22562.309748,
+      "combinedRange": [
+        22539.004280999994,
+        25977.646798000023
+      ],
+      "arrivalP50": 266.95896600000015,
+      "arrivalP95": 423.5308109999969,
+      "observedRssMiB": [
+        882.94921875,
+        903.265625
+      ],
+      "lifetimeRssMiB": [
+        907.5390625,
+        958.90234375
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 100734.56,
+      "method": "high-left",
+      "assemblyMedian": 17963.255819999988,
+      "assemblyRange": [
+        17452.222237999988,
+        18967.603906999975
+      ],
+      "publicationMedian": 4531.734176000013,
+      "publicationRange": [
+        4468.315332000027,
+        4914.661659999994
+      ],
+      "combinedMedian": 22494.989996,
+      "combinedRange": [
+        21920.537570000015,
+        23882.26556699997
+      ],
+      "arrivalP50": 251.5279945000002,
+      "arrivalP95": 387.18917599999986,
+      "observedRssMiB": [
+        827.46484375,
+        853.16015625
+      ],
+      "lifetimeRssMiB": [
+        861.3046875,
+        867.140625
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 100734.56,
+      "method": "jsts",
+      "assemblyMedian": 14397.090479000039,
+      "assemblyRange": [
+        14343.426074000006,
+        14681.053675000003
+      ],
+      "publicationMedian": 4993.12019199998,
+      "publicationRange": [
+        4960.727823999987,
+        5157.3491839999515
+      ],
+      "combinedMedian": 19390.21067100002,
+      "combinedRange": [
+        19304.153897999993,
+        19838.402858999954
+      ],
+      "arrivalP50": 212.8725599999998,
+      "arrivalP95": 310.6279810000051,
+      "observedRssMiB": [
+        982.3828125,
+        1004.46875
+      ],
+      "lifetimeRssMiB": [
+        1028.0546875,
+        1033.72265625
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 101598.81,
+      "method": "persistent",
+      "assemblyMedian": 10346.191423999986,
+      "assemblyRange": [
+        10181.06605300002,
+        11546.316297000027
+      ],
+      "publicationMedian": 4796.513641000009,
+      "publicationRange": [
+        4623.411683000013,
+        5324.336470000002
+      ],
+      "combinedMedian": 14977.57969400003,
+      "combinedRange": [
+        14969.603106999999,
+        16870.65276700003
+      ],
+      "arrivalP50": 126.97965149999891,
+      "arrivalP95": 251.1444819999997,
+      "observedRssMiB": [
+        1072.32421875,
+        1101.7421875
+      ],
+      "lifetimeRssMiB": [
+        1095.953125,
+        1115.875
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 101598.81,
+      "method": "replay",
+      "assemblyMedian": 17280.265921999966,
+      "assemblyRange": [
+        17235.95041599999,
+        22279.454132000013
+      ],
+      "publicationMedian": 4737.100020999995,
+      "publicationRange": [
+        4614.611024000027,
+        5969.207759999994
+      ],
+      "combinedMedian": 22017.36594299996,
+      "combinedRange": [
+        21850.561440000016,
+        28248.661892000007
+      ],
+      "arrivalP50": 239.57854200000293,
+      "arrivalP95": 435.82697899999766,
+      "observedRssMiB": [
+        942.8359375,
+        999.87890625
+      ],
+      "lifetimeRssMiB": [
+        968.51953125,
+        1036.34765625
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 101598.81,
+      "method": "high-left",
+      "assemblyMedian": 17766.34147099998,
+      "assemblyRange": [
+        17570.25741499999,
+        22885.943662999995
+      ],
+      "publicationMedian": 4418.1753449999815,
+      "publicationRange": [
+        4382.851499999972,
+        5481.987735999959
+      ],
+      "combinedMedian": 22149.192970999953,
+      "combinedRange": [
+        21988.43275999997,
+        28367.931398999954
+      ],
+      "arrivalP50": 209.66870500000005,
+      "arrivalP95": 465.9649520000021,
+      "observedRssMiB": [
+        873.75,
+        887.0078125
+      ],
+      "lifetimeRssMiB": [
+        883.75,
+        906.53125
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "msl",
+      "level": 101598.81,
+      "method": "jsts",
+      "assemblyMedian": 13501.678771000003,
+      "assemblyRange": [
+        13374.303991000008,
+        16685.319735999983
+      ],
+      "publicationMedian": 4832.956091999989,
+      "publicationRange": [
+        4786.509962000004,
+        6236.289417000007
+      ],
+      "combinedMedian": 18288.188733000006,
+      "combinedRange": [
+        18207.260082999997,
+        22921.60915299999
+      ],
+      "arrivalP50": 185.5059784999994,
+      "arrivalP95": 340.41101999999955,
+      "observedRssMiB": [
+        1028.1953125,
+        1091.71875
+      ],
+      "lifetimeRssMiB": [
+        1044.79296875,
+        1095.9296875
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 100551.55,
+      "method": "persistent",
+      "assemblyMedian": 18684.693986,
+      "assemblyRange": [
+        18231.225397000027,
+        21094.996414000037
+      ],
+      "publicationMedian": 9557.082609000026,
+      "publicationRange": [
+        9010.499895999958,
+        9996.180701999994
+      ],
+      "combinedMedian": 28241.776595000025,
+      "combinedRange": [
+        27241.725292999985,
+        31091.17711600003
+      ],
+      "arrivalP50": 253.13734100000147,
+      "arrivalP95": 442.22734299999865,
+      "observedRssMiB": [
+        1687.90625,
+        1769.87890625
+      ],
+      "lifetimeRssMiB": [
+        1741.1953125,
+        1770.1484375
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 100551.55,
+      "method": "replay",
+      "assemblyMedian": 35414.617556,
+      "assemblyRange": [
+        33948.97411600003,
+        40688.05635400001
+      ],
+      "publicationMedian": 9587.197695000003,
+      "publicationRange": [
+        8880.488337999974,
+        10842.358826000018
+      ],
+      "combinedMedian": 45001.815251,
+      "combinedRange": [
+        42829.462454,
+        51530.415180000025
+      ],
+      "arrivalP50": 491.4527665000023,
+      "arrivalP95": 775.733018999992,
+      "observedRssMiB": [
+        1360.63671875,
+        1416.515625
+      ],
+      "lifetimeRssMiB": [
+        1401.59375,
+        1442.73828125
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 100551.55,
+      "method": "high-left",
+      "assemblyMedian": 37887.934760999924,
+      "assemblyRange": [
+        37569.39259100006,
+        44466.990088000035
+      ],
+      "publicationMedian": 8741.86889999995,
+      "publicationRange": [
+        8326.847219000003,
+        9778.303508000063
+      ],
+      "combinedMedian": 46629.803660999874,
+      "combinedRange": [
+        45896.239810000065,
+        54245.2935960001
+      ],
+      "arrivalP50": 553.4208250000011,
+      "arrivalP95": 860.7429970000085,
+      "observedRssMiB": [
+        1188.53125,
+        1253.46875
+      ],
+      "lifetimeRssMiB": [
+        1194.65625,
+        1260.55859375
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 100551.55,
+      "method": "jsts",
+      "assemblyMedian": 25859.666465000024,
+      "assemblyRange": [
+        25606.709698999977,
+        36949.45370999995
+      ],
+      "publicationMedian": 9508.044840999959,
+      "publicationRange": [
+        9110.665303000038,
+        13780.208993000066
+      ],
+      "combinedMedian": 35367.71130599998,
+      "combinedRange": [
+        34717.375002000015,
+        50729.662703000016
+      ],
+      "arrivalP50": 415.0205180000012,
+      "arrivalP95": 617.739849000005,
+      "observedRssMiB": [
+        1531.5546875,
+        1533.203125
+      ],
+      "lifetimeRssMiB": [
+        1548.2734375,
+        1551.01171875
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 98259.55,
+      "method": "persistent",
+      "assemblyMedian": 23035.20503399994,
+      "assemblyRange": [
+        22629.947986,
+        23563.06332299998
+      ],
+      "publicationMedian": 9569.381321000008,
+      "publicationRange": [
+        9420.656638000015,
+        9610.118637999978
+      ],
+      "combinedMedian": 32604.58635499995,
+      "combinedRange": [
+        32050.604624000014,
+        33173.18196099996
+      ],
+      "arrivalP50": 310.8916250000002,
+      "arrivalP95": 462.3013670000073,
+      "observedRssMiB": [
+        1737.31640625,
+        1775.72265625
+      ],
+      "lifetimeRssMiB": [
+        1760.8125,
+        1782.6015625
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 98259.55,
+      "method": "replay",
+      "assemblyMedian": 41495.773797,
+      "assemblyRange": [
+        40327.309714,
+        43644.10736500005
+      ],
+      "publicationMedian": 9626.399809999995,
+      "publicationRange": [
+        9325.382231000018,
+        10099.246526000024
+      ],
+      "combinedMedian": 51122.173607,
+      "combinedRange": [
+        49652.69194500002,
+        53743.35389100007
+      ],
+      "arrivalP50": 603.7555990000037,
+      "arrivalP95": 860.2101840000105,
+      "observedRssMiB": [
+        1340.2265625,
+        1387.30078125
+      ],
+      "lifetimeRssMiB": [
+        1362.01171875,
+        1406.9765625
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 98259.55,
+      "method": "high-left",
+      "assemblyMedian": 43900.380067,
+      "assemblyRange": [
+        40192.580463999984,
+        46467.897096000015
+      ],
+      "publicationMedian": 9614.565183999977,
+      "publicationRange": [
+        9214.667746000028,
+        10390.33830399999
+      ],
+      "combinedMedian": 53514.945250999976,
+      "combinedRange": [
+        49407.24821000001,
+        56858.235400000005
+      ],
+      "arrivalP50": 609.728551500004,
+      "arrivalP95": 898.0127549999888,
+      "observedRssMiB": [
+        1269.1484375,
+        1304.79296875
+      ],
+      "lifetimeRssMiB": [
+        1299.48828125,
+        1332.265625
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 98259.55,
+      "method": "jsts",
+      "assemblyMedian": 31345.591170000007,
+      "assemblyRange": [
+        31136.669239999967,
+        32105.369462000002
+      ],
+      "publicationMedian": 9732.07074800002,
+      "publicationRange": [
+        9603.018946000055,
+        9849.311087999995
+      ],
+      "combinedMedian": 41077.66191800003,
+      "combinedRange": [
+        40739.68818600002,
+        41954.68055
+      ],
+      "arrivalP50": 456.5743564999939,
+      "arrivalP95": 646.7341989999986,
+      "observedRssMiB": [
+        1538.06640625,
+        1552.36328125
+      ],
+      "lifetimeRssMiB": [
+        1546.76171875,
+        1561.05859375
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 101344.55,
+      "method": "persistent",
+      "assemblyMedian": 26169.278537999966,
+      "assemblyRange": [
+        23482.971743999988,
+        27588.173902999974
+      ],
+      "publicationMedian": 7956.077138999986,
+      "publicationRange": [
+        7266.241564999975,
+        8300.028649999978
+      ],
+      "combinedMedian": 34469.30718799995,
+      "combinedRange": [
+        30749.213308999962,
+        35544.25104199996
+      ],
+      "arrivalP50": 265.34031400000094,
+      "arrivalP95": 566.9144670000023,
+      "observedRssMiB": [
+        2017.921875,
+        2056.5625
+      ],
+      "lifetimeRssMiB": [
+        2031.8203125,
+        2072.9921875
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 101344.55,
+      "method": "replay",
+      "assemblyMedian": 41957.43027700001,
+      "assemblyRange": [
+        41700.751007,
+        44371.90207400003
+      ],
+      "publicationMedian": 7334.590348000005,
+      "publicationRange": [
+        7171.390254999969,
+        7465.912669999998
+      ],
+      "combinedMedian": 49292.02062500001,
+      "combinedRange": [
+        48872.14126199997,
+        51837.814744000025
+      ],
+      "arrivalP50": 506.3928640000013,
+      "arrivalP95": 1161.6876429999975,
+      "observedRssMiB": [
+        1587.35546875,
+        1762.33984375
+      ],
+      "lifetimeRssMiB": [
+        1610.203125,
+        1787.5625
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 101344.55,
+      "method": "high-left",
+      "assemblyMedian": 28870.812101000032,
+      "assemblyRange": [
+        28003.982266999963,
+        31824.08725700003
+      ],
+      "publicationMedian": 7099.406898000045,
+      "publicationRange": [
+        6759.034613999946,
+        7115.627486000034
+      ],
+      "combinedMedian": 35970.21899900008,
+      "combinedRange": [
+        34763.01688099991,
+        38939.71474300006
+      ],
+      "arrivalP50": 386.5969675000015,
+      "arrivalP95": 689.2658280000032,
+      "observedRssMiB": [
+        1133.8515625,
+        1148.26171875
+      ],
+      "lifetimeRssMiB": [
+        1138.1015625,
+        1174.28515625
+      ],
+      "limited": 0
+    },
+    {
+      "dataset": "sp",
+      "level": 101344.55,
+      "method": "jsts",
+      "assemblyMedian": 23962.39398400001,
+      "assemblyRange": [
+        23694.43649499998,
+        27041.993398000028
+      ],
+      "publicationMedian": 7769.71426500001,
+      "publicationRange": [
+        7767.664730000026,
+        8919.275874000086
+      ],
+      "combinedMedian": 31732.10824900002,
+      "combinedRange": [
+        31462.101225000006,
+        35961.269272000114
+      ],
+      "arrivalP50": 316.97995699999956,
+      "arrivalP95": 599.7077170000048,
+      "observedRssMiB": [
+        1316.05078125,
+        1341.8359375
+      ],
+      "lifetimeRssMiB": [
+        1355.3359375,
+        1367.77734375
+      ],
+      "limited": 0
+    }
+  ]
+}

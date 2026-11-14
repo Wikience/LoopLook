@@ -1,0 +1,20 @@
+{
+  "name": "incremental-isoline-ambiguity-resolution",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Research software accompanying Ambiguity resolution in incremental isoline construction",
+  "engines": { "node": ">=20" },
+  "dependencies": { "@turf/jsts": "2.7.2", "jsts": "2.12.1" },
+  "devDependencies": { "esbuild": "0.28.2", "jest": "29.7.0" },
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:playground": "node --test src/tools/playground/session.test.js",
+    "test:controls": "node algorithm_improvement_notes/ambiguity_resolution/scripts/looplook_mechanism_controls.js",
+    "build:playground": "node src/tools/playground/build.js",
+    "playground": "node src/tools/playground/build.js --serve"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/src/test/unit/*.test.js"]
+  }
+}

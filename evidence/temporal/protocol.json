@@ -1,0 +1,110 @@
+{
+  "startedAt": "2026-11-07T05:24:57.292Z",
+  "validTime": "2024-01-15T12:00:00+00:00",
+  "cases": [
+    {
+      "dataset": "msl",
+      "input": "results/looplook-temporal-20261107/inputs/msl-20240115T1200Z.csv",
+      "inputHash": "35d19df12274fef97afa4a939d9da4cac78357dd23bcdde77f5667d3b1899247",
+      "level": 100203.521484375,
+      "levelSources": [
+        "valid-cell-centre-quantile-0.25"
+      ]
+    },
+    {
+      "dataset": "msl",
+      "input": "results/looplook-temporal-20261107/inputs/msl-20240115T1200Z.csv",
+      "inputHash": "35d19df12274fef97afa4a939d9da4cac78357dd23bcdde77f5667d3b1899247",
+      "level": 101174.705078125,
+      "levelSources": [
+        "valid-cell-centre-quantile-0.5"
+      ]
+    },
+    {
+      "dataset": "msl",
+      "input": "results/looplook-temporal-20261107/inputs/msl-20240115T1200Z.csv",
+      "inputHash": "35d19df12274fef97afa4a939d9da4cac78357dd23bcdde77f5667d3b1899247",
+      "level": 101973.65234375,
+      "levelSources": [
+        "valid-cell-centre-quantile-0.75"
+      ]
+    },
+    {
+      "dataset": "sp",
+      "input": "results/looplook-temporal-20261107/inputs/sp-20240115T1200Z.csv",
+      "inputHash": "404439ad57557524270501e359409fb3a4f8dd3382eaa1c58c94f98ebaf2df93",
+      "level": 97689.751953125,
+      "levelSources": [
+        "valid-cell-centre-quantile-0.25"
+      ]
+    },
+    {
+      "dataset": "sp",
+      "input": "results/looplook-temporal-20261107/inputs/sp-20240115T1200Z.csv",
+      "inputHash": "404439ad57557524270501e359409fb3a4f8dd3382eaa1c58c94f98ebaf2df93",
+      "level": 100659.09765625,
+      "levelSources": [
+        "valid-cell-centre-quantile-0.5"
+      ]
+    },
+    {
+      "dataset": "sp",
+      "input": "results/looplook-temporal-20261107/inputs/sp-20240115T1200Z.csv",
+      "inputHash": "404439ad57557524270501e359409fb3a4f8dd3382eaa1c58c94f98ebaf2df93",
+      "level": 101562.896484375,
+      "levelSources": [
+        "valid-cell-centre-quantile-0.75"
+      ]
+    }
+  ],
+  "orders": [
+    "original",
+    "reverse",
+    "shuffle"
+  ],
+  "seed": 20261103,
+  "tileSize": 128,
+  "tiles": 72,
+  "statesPerSequence": 76,
+  "methods": [
+    "persistent",
+    "replay",
+    "no-branch"
+  ],
+  "options": {
+    "scalarSelection": "bounded-side",
+    "maxStates": 20000
+  },
+  "acquisitionSha256": "3837e4f7d5b27d8602cca7c436739e58483c1a8e5ec12940602b881e899aa8b8",
+  "codeHashes": {
+    "algorithm_improvement_notes/ambiguity_resolution/scripts/controlled_evaluation.js": "b6e2c6ff73ffed67d960877d1dfd42e6d1cf0dbd85a69570432998131cd7573b",
+    "algorithm_improvement_notes/ambiguity_resolution/scripts/evaluate_looplook_matched.js": "9275f26d796a5814723cd834a1830a31f971b20b763b3c26ed21859864cbb247",
+    "algorithm_improvement_notes/ambiguity_resolution/scripts/evaluate_polygonization.js": "71b11b13ca79d3cd2bf561c359f059edb5ae17c397fb21ecaf4b03f2c4f31f14",
+    "algorithm_improvement_notes/ambiguity_resolution/scripts/full_grid_evaluation.js": "9079d975ce16bd36f1c5c84a8bfa49b37d29c83c4aec0372fa50edc1202eed65",
+    "algorithm_improvement_notes/ambiguity_resolution/scripts/looplook_mechanism_controls.js": "f216174f3ed8069bea2a27a5acd24c870d2cca754106b0378c344bf22401f386",
+    "node_modules/@turf/jsts/node_modules/jsts/dist/jsts.min.js": "0939cf5f65b3bf71bd1f3c16257ad8267a59ff97a1d1d2ea5d09cfc1a62db5f0",
+    "scripts/evaluate_looplook_temporal.js": "bd2d5e78bef437e7349e9bc2b465b37db68d6ac34c0209c6006c219a15e7a679",
+    "src/algorithms/standard/full-grid-polygon-reference.js": "b9888410b942c0a792cdf688bcded2dba985a13f7caec67c4f70054b3ede0873",
+    "src/algorithms/standard/zalipynis-polygon-reference.js": "de6b07857fc09a64873f206eee3954d0a6aca10dc6bb3d31f17265ff7b3884d6",
+    "src/algorithms/tiled/topology-aware-strip.js": "6e36ed8050d08704906dd43b7ece31236d80261c0fe1386fc657f009d520ab5e",
+    "src/core/conrec.js": "15eab1046abf49278b42988010b16fa7ba4d19ff76ea55df259fba5e70ac25e8",
+    "src/core/incrementalLoopLook.js": "a82fed802ec922961a0aa3bc38a30f52092dbd26a5112980f8dbb4217e8e08fd",
+    "src/core/loopLook.js": "4505cdd0eb9d73efd1e14c721109f268c137c73bf9979d6f846524e7344012a9",
+    "src/core/loopLookEvidence.js": "0a2691962d5df3baa400561b3a5c34b8ee05bdb68ee46ff97d35970e4369d3d9",
+    "src/core/loopLookGraph.js": "2c5d3dc134d26a547790c53111acfe5a56014649dbf543150c5736a01a4d7f80",
+    "src/core/orientationJunctions.js": "7a47742992b34455618f3f85546f770226cfc00fd455bf57f2d686efb523c23c",
+    "scripts/acquire_looplook_temporal.py": "233690a85986990378c3f27fb819674eee249df5f5dc98bf71ef6569f8ed810c",
+    "package-lock.json": "3c653148bf83096d6c4eecb8452aac6f1a8278b9cefe2cc4462100720caaa43d"
+  },
+  "environment": {
+    "node": "v24.15.0",
+    "v8": "13.6.233.17-node.48",
+    "platform": "linux",
+    "memoryAvailableAtStart": [
+      "MemAvailable:    2889464 kB",
+      "SwapFree:       13866876 kB"
+    ]
+  },
+  "semantics": "Imported extractTrace with its independent supported-cell extraction oracle, +500 Pa centre replacement, eviction, original restoration, identical replacement. Same bounded-side/maxStates20000. Scalar midpoint support is local only, not scientific connectivity truth. Provider regridded ERA5; no local resampling or CDS-identity assertion. Old MSL timestamp unverified.",
+  "retention": "All per-state metrics and sorted boundary hashes; gzip native plus reconciled-residual publications at states72-76 or any signature/boundary difference. No comparative timing claims. Sequential fresh per-sequence children, 2304MiB V8 heap cap."
+}

@@ -1,0 +1,77 @@
+netcdf /home/uzo/Desktop/isolines/dataset/two/dc4e85bff99c1fe654346fc9f6fb8437.nc {
+  dimensions:
+    longitude = 1440;
+    latitude = 721;
+    valid_time = 1;
+  variables:
+    long number;
+      :long_name = "ensemble member numerical id";
+      :units = "1";
+      :standard_name = "realization";
+
+    float sp(valid_time=1, latitude=721, longitude=1440);
+      :_FillValue = NaNf; // float
+      :GRIB_paramId = 134L; // long
+      :GRIB_dataType = "an";
+      :GRIB_numberOfPoints = 1038240L; // long
+      :GRIB_typeOfLevel = "surface";
+      :GRIB_stepUnits = 1L; // long
+      :GRIB_stepType = "instant";
+      :GRIB_gridType = "regular_ll";
+      :GRIB_uvRelativeToGrid = 0L; // long
+      :GRIB_NV = 0L; // long
+      :GRIB_Nx = 1440L; // long
+      :GRIB_Ny = 721L; // long
+      :GRIB_cfName = "surface_air_pressure";
+      :GRIB_cfVarName = "sp";
+      :GRIB_gridDefinitionDescription = "Latitude/Longitude Grid";
+      :GRIB_iDirectionIncrementInDegrees = 0.25; // double
+      :GRIB_iScansNegatively = 0L; // long
+      :GRIB_jDirectionIncrementInDegrees = 0.25; // double
+      :GRIB_jPointsAreConsecutive = 0L; // long
+      :GRIB_jScansPositively = 0L; // long
+      :GRIB_latitudeOfFirstGridPointInDegrees = 90.0; // double
+      :GRIB_latitudeOfLastGridPointInDegrees = -90.0; // double
+      :GRIB_longitudeOfFirstGridPointInDegrees = 0.0; // double
+      :GRIB_longitudeOfLastGridPointInDegrees = 359.75; // double
+      :GRIB_missingValue = 3.4028234663852886E38; // double
+      :GRIB_name = "Surface pressure";
+      :GRIB_shortName = "sp";
+      :GRIB_totalNumber = 0L; // long
+      :GRIB_units = "Pa";
+      :long_name = "Surface pressure";
+      :units = "Pa";
+      :standard_name = "surface_air_pressure";
+      :GRIB_surface = 0.0; // double
+      :coordinates = "number valid_time latitude longitude expver";
+      :_ChunkSizes = 1U, 721U, 1440U; // uint
+
+    double longitude(longitude=1440);
+      :_FillValue = NaN; // double
+      :units = "degrees_east";
+      :standard_name = "longitude";
+      :long_name = "longitude";
+
+    String expver;
+
+    double latitude(latitude=721);
+      :_FillValue = NaN; // double
+      :units = "degrees_north";
+      :standard_name = "latitude";
+      :long_name = "latitude";
+      :stored_direction = "decreasing";
+
+    long valid_time(valid_time=1);
+      :long_name = "time";
+      :standard_name = "time";
+      :units = "seconds since 1970-01-01";
+      :calendar = "proleptic_gregorian";
+
+  // global attributes:
+  :GRIB_centre = "ecmf";
+  :GRIB_centreDescription = "European Centre for Medium-Range Weather Forecasts";
+  :GRIB_subCentre = 0L; // long
+  :Conventions = "CF-1.7";
+  :institution = "European Centre for Medium-Range Weather Forecasts";
+  :history = "2026-04-29T05:13 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.42.0 with {\"source\": \"tmp2wt6ii45/data.grib\", \"filter_by_keys\": {\"stream\": [\"oper\"], \"stepType\": [\"instant\"]}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}";
+}
