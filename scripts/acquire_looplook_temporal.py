@@ -115,3 +115,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+# (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

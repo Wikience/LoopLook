@@ -234,3 +234,5 @@ function compareNearEndpoints(segments, associations, { maxAssociationStates = 6
 }
 
 module.exports = compareNearEndpoints;
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

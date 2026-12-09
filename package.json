@@ -15,6 +15,6 @@
   },
   "jest": {
     "testEnvironment": "node",
-    "testMatch": ["**/src/test/unit/*.test.js"]
+    "testMatch": ["<rootDir>/src/test/unit/*.test.js"]
   }
 }

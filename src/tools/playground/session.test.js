@@ -69,3 +69,5 @@ test("only ERA5 MSL and SP are offered, with order-independent boundaries and re
   assert.notDeepEqual(fieldValues[0], fieldValues[1]);
   assert.throws(() => createSession({ example: "sketch" }), /Unknown example/);
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

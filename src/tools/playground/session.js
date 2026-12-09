@@ -164,3 +164,5 @@ function computeCell({ level, corner }) {
   };
 }
 module.exports = { createSession, computeCell };
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

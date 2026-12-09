@@ -162,3 +162,5 @@ test('scalar notifications invalidate the published tile snapshot and tile repla
   expect(replaced.nearEndpointAnalysis.incremental.scalarReads).toBeGreaterThan(0);
   expect(signature(replaced)).toEqual(signature(first));
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

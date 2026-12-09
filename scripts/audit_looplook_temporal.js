@@ -80,3 +80,5 @@ const report = { completedAt: new Date().toISOString(), evaluatorSHA256: hash(fs
   checks: 'Native and exported exact coordinate union, no reconciliation, independent canonical boundaries, JSTS validity, trace hashes. Local scalar samples recur across lifecycle states; not global connectivity certification.' };
 fs.writeFileSync(destination, JSON.stringify(report, null, 2) + '\n', { flag: 'wx' });
 console.log(JSON.stringify({ publications, completeStates, scalarSamples }));
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

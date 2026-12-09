@@ -1,0 +1,36 @@
+{
+  "supplementalSourceHashes": {
+    "algorithm_improvement_notes/competitor_evaluation_20261116/gdal_segment_adapter.cpp": "ce0447db4369c4ea92cde56d6be47d272927ea082cbfa7726f2e48d9cc2232c9",
+    "algorithm_improvement_notes/competitor_evaluation_20261116/build_gdal_adapter.sh": "21bb65d986b1f44f26689e1363f49a990d8ea05c9f03a3a07e1d4281065d63b8",
+    "vendor/d3/node_modules/d3-contour/package.json": "083a62853a155014fef0b29b6b5593615a401f7623879416ec451c14e7ab437b",
+    "dem_data/native_window_20261127/followup_20261204/summarize.py": "290fe9b346a63091c0eb882e35ca030e40db4ac164f6b806a8a09a519f7deddc"
+  },
+  "originalRunSourceDriftAtCompletion": {
+    "src/core/conrec.js": false,
+    "src/core/loopLook.js": false,
+    "src/core/loopLookGraph.js": false,
+    "src/core/loopLookEvidence.js": false,
+    "src/core/orientationJunctions.js": false,
+    "dem_data/native_window_20261127/followup_20261204/evaluate.cjs": false,
+    "dem_data/native_window_20261127/followup_20261204/PROTOCOL.md": false,
+    "dem_data/native_window_20261127/followup_20261204/audit.py": false,
+    "vendor/d3/node_modules/d3-contour/src/contours.js": false,
+    "build/competitor-evaluation/gdal-segment-adapter": false,
+    "algorithm_improvement_notes/competitor_evaluation_20261116/broader/split_walk.cjs": false,
+    "vendor/gdal-3.8.4/segment_merger.h": false,
+    "vendor/gdal-3.8.4/point.h": false,
+    "vendor/gdal-3.8.4/utility.h": false,
+    "dem_data/native_window_20261127/manifest.json": false,
+    "package-lock.json": false
+  },
+  "artifacts": {
+    "PROTOCOL.md": "8e77540b159c90068adeba3930e9f9826bcdad0c7c8be876e8c7c04df53f7e63",
+    "selection.json": "538dca896010020c9ec4a6d4e01a1184e7110dfba3d27ad9bebd321d94e10d2a",
+    "provenance.json": "818a56cad7b456e45d463423ed8f293cb7342641e4b5962d33cb94f2b26f7571",
+    "completed.json": "1f1d5abad0d0d1ff3893ebc7c5ba026410f8e36b37bf63de639f4ee11ea9accd",
+    "audit.json": "472f0fa139e035214499701d5dd699624066fbdbfcfd8ba9311f1685f13ac667",
+    "branch_cycles.json.gz": "8d94b0a4e1d696a2ee7c9382b8156a7ece16bcc3f9b9a721b9b2a8bd2a7ffb91",
+    "counts.csv": "a72d1635a6e7feaef5b207ca2a749ff84fe9d65c759304b001c8bdb3b4e9cf6b",
+    "targeted_65m_component.json.gz": "5622fb9d04739b0a592a73aa767a8c686bcb1a193b39f5879657c7555cbf212e"
+  }
+}

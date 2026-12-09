@@ -392,3 +392,5 @@ class Conrec {
 }
 
 module.exports = Conrec;
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

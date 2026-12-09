@@ -2,3 +2,7 @@ node_modules/
 build/
 coverage/
 new-*/
+.venv-reproduction/
+vendor/gdal-dev/
+!vendor/d3/node_modules/
+!vendor/d3/node_modules/**

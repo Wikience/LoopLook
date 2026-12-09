@@ -245,3 +245,5 @@ describe('FullGridPolygonReference', () => {
     expect(Math.max(...longitudes)).toBeLessThanOrEqual(360);
   });
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

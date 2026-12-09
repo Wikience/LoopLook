@@ -55,3 +55,5 @@ describe('CONREC extraction', () => {
     expect(Number.isNaN(builder.tiles.get('0,0').data[1][1])).toBe(true);
   });
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

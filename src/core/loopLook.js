@@ -147,3 +147,5 @@ class LoopLook {
 }
 
 module.exports = LoopLook;
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

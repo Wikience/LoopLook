@@ -15,3 +15,5 @@ self.onmessage = ({ data: { id, action, input } }) => {
     self.postMessage({ id, error: error.message });
   }
 };
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

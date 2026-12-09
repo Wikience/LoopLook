@@ -51,3 +51,5 @@ test('area certificates include both sides of integer boundaries and bound cell 
   expect(() => sample.certifyRegion({ ...box, minX: NaN })).toThrow();
   expect(() => sample.certifyRegion(box, 0)).toThrow();
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

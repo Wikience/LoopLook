@@ -63,3 +63,5 @@ function compressPaths(nodes, edges, anchors = new Set()) {
 }
 
 module.exports = { pointKey, storeSegments, canonicalRing, compressPaths };
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

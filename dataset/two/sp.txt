@@ -1,4 +1,4 @@
-netcdf /home/uzo/Desktop/isolines/dataset/two/dc4e85bff99c1fe654346fc9f6fb8437.nc {
+netcdf dc4e85bff99c1fe654346fc9f6fb8437.nc {
   dimensions:
     longitude = 1440;
     latitude = 721;

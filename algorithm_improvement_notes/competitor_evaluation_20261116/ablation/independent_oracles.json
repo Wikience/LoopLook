@@ -1,0 +1,3942 @@
+{
+  "manifestSHA256": "f470f5b148a44e9e48b2ac53ecf2c2c04899ac3fdd8748c0743ecb37035812bd",
+  "noAlgorithmComparisonPerformed": true,
+  "cases": [
+    {
+      "id": "raster-ternary-00086",
+      "graph": {
+        "vertices": 4,
+        "uniqueEdges": 4,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 1,
+          "2": 2,
+          "3": 1
+        },
+        "maxDegree": 3,
+        "cycleRank": 1,
+        "elementarySimpleCycles": 1,
+        "bridges": 1,
+        "cycleWithTail": true,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":4,\"uniqueEdges\":4,\"components\":1,\"degreeHistogram\":{\"1\":1,\"2\":2,\"3\":1},\"maxDegree\":3,\"cycleRank\":1,\"elementarySimpleCycles\":1,\"bridges\":1,\"cycleWithTail\":true,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[3],\"cycleEdgeMembership\":[0,1,1,1]}",
+      "rawSegmentOccurrences": 4,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 4,
+        "rationalVertices": 4,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 1,
+        "pointOnlyTrianglesOmitted": 6
+      },
+      "exactSourceEdges": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "edgeKeys": [
+            "[\"[0.5,0.5]\",\"[1,0]\"]",
+            "[\"[0.5,0.5]\",\"[1,1]\"]",
+            "[\"[1,0]\",\"[1,1]\"]"
+          ]
+        }
+      ],
+      "bridges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ]
+      ],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00095",
+      "graph": {
+        "vertices": 5,
+        "uniqueEdges": 5,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 2,
+          "2": 1,
+          "3": 2
+        },
+        "maxDegree": 3,
+        "cycleRank": 1,
+        "elementarySimpleCycles": 1,
+        "bridges": 2,
+        "cycleWithTail": true,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":5,\"uniqueEdges\":5,\"components\":1,\"degreeHistogram\":{\"1\":2,\"2\":1,\"3\":2},\"maxDegree\":3,\"cycleRank\":1,\"elementarySimpleCycles\":1,\"bridges\":2,\"cycleWithTail\":true,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[3],\"cycleEdgeMembership\":[0,0,1,1,1]}",
+      "rawSegmentOccurrences": 5,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 5,
+        "rationalVertices": 5,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 1,
+        "pointOnlyTrianglesOmitted": 6
+      },
+      "exactSourceEdges": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "edgeKeys": [
+            "[\"[0.5,0.5]\",\"[1,0]\"]",
+            "[\"[0.5,0.5]\",\"[1,1]\"]",
+            "[\"[1,0]\",\"[1,1]\"]"
+          ]
+        }
+      ],
+      "bridges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ]
+      ],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00104",
+      "graph": {
+        "vertices": 6,
+        "uniqueEdges": 6,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "maxDegree": 3,
+        "cycleRank": 1,
+        "elementarySimpleCycles": 1,
+        "bridges": 2,
+        "cycleWithTail": true,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":6,\"uniqueEdges\":6,\"components\":1,\"degreeHistogram\":{\"1\":2,\"2\":2,\"3\":2},\"maxDegree\":3,\"cycleRank\":1,\"elementarySimpleCycles\":1,\"bridges\":2,\"cycleWithTail\":true,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[4],\"cycleEdgeMembership\":[0,0,1,1,1,1]}",
+      "rawSegmentOccurrences": 6,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 6,
+        "rationalVertices": 6,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 2,
+        "pointOnlyTrianglesOmitted": 4
+      },
+      "exactSourceEdges": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1.5,
+            0.5
+          ],
+          [
+            2,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1.5,
+            0.5
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1.5,
+              0.5
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "edgeKeys": [
+            "[\"[0.5,0.5]\",\"[1,0]\"]",
+            "[\"[0.5,0.5]\",\"[1,1]\"]",
+            "[\"[1,0]\",\"[1.5,0.5]\"]",
+            "[\"[1,1]\",\"[1.5,0.5]\"]"
+          ]
+        }
+      ],
+      "bridges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            1.5,
+            0.5
+          ],
+          [
+            2,
+            0.5
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1.5,
+            0.5
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ]
+      ],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00114",
+      "graph": {
+        "vertices": 6,
+        "uniqueEdges": 6,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 2,
+          "2": 2,
+          "3": 2
+        },
+        "maxDegree": 3,
+        "cycleRank": 1,
+        "elementarySimpleCycles": 1,
+        "bridges": 3,
+        "cycleWithTail": true,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":6,\"uniqueEdges\":6,\"components\":1,\"degreeHistogram\":{\"1\":2,\"2\":2,\"3\":2},\"maxDegree\":3,\"cycleRank\":1,\"elementarySimpleCycles\":1,\"bridges\":3,\"cycleWithTail\":true,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[3],\"cycleEdgeMembership\":[0,0,0,1,1,1]}",
+      "rawSegmentOccurrences": 6,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 6,
+        "rationalVertices": 6,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 1,
+        "pointOnlyTrianglesOmitted": 5
+      },
+      "exactSourceEdges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1.5,
+            0
+          ],
+          [
+            1.4,
+            0.4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1.4,
+            0.4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              7,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [
+        {
+          "points": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "edgeKeys": [
+            "[\"[0,1]\",\"[0.5,0.5]\"]",
+            "[\"[0,1]\",\"[1,1]\"]",
+            "[\"[0.5,0.5]\",\"[1,1]\"]"
+          ]
+        }
+      ],
+      "bridges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1.4,
+            0.4
+          ]
+        ],
+        [
+          [
+            1.5,
+            0
+          ],
+          [
+            1.4,
+            0.4
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00128",
+      "graph": {
+        "vertices": 7,
+        "uniqueEdges": 6,
+        "components": 2,
+        "degreeHistogram": {
+          "1": 3,
+          "2": 3,
+          "3": 1
+        },
+        "maxDegree": 3,
+        "cycleRank": 1,
+        "elementarySimpleCycles": 1,
+        "bridges": 3,
+        "cycleWithTail": true,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":7,\"uniqueEdges\":6,\"components\":2,\"degreeHistogram\":{\"1\":3,\"2\":3,\"3\":1},\"maxDegree\":3,\"cycleRank\":1,\"elementarySimpleCycles\":1,\"bridges\":3,\"cycleWithTail\":true,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[3],\"cycleEdgeMembership\":[0,0,0,1,1,1]}",
+      "rawSegmentOccurrences": 6,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 7,
+        "rationalVertices": 7,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 1,
+        "pointOnlyTrianglesOmitted": 6
+      },
+      "exactSourceEdges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1.5,
+            0
+          ],
+          [
+            1.6,
+            0.4
+          ]
+        ],
+        [
+          [
+            2,
+            0.5
+          ],
+          [
+            1.6,
+            0.4
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [
+        {
+          "points": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0.5,
+              0.5
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "edgeKeys": [
+            "[\"[0,1]\",\"[0.5,0.5]\"]",
+            "[\"[0,1]\",\"[1,1]\"]",
+            "[\"[0.5,0.5]\",\"[1,1]\"]"
+          ]
+        }
+      ],
+      "bridges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0
+          ]
+        ],
+        [
+          [
+            1.5,
+            0
+          ],
+          [
+            1.6,
+            0.4
+          ]
+        ],
+        [
+          [
+            2,
+            0.5
+          ],
+          [
+            1.6,
+            0.4
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00147",
+      "graph": {
+        "vertices": 7,
+        "uniqueEdges": 7,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 3,
+          "2": 1,
+          "3": 3
+        },
+        "maxDegree": 3,
+        "cycleRank": 1,
+        "elementarySimpleCycles": 1,
+        "bridges": 4,
+        "cycleWithTail": true,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":7,\"uniqueEdges\":7,\"components\":1,\"degreeHistogram\":{\"1\":3,\"2\":1,\"3\":3},\"maxDegree\":3,\"cycleRank\":1,\"elementarySimpleCycles\":1,\"bridges\":4,\"cycleWithTail\":true,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[3],\"cycleEdgeMembership\":[0,0,0,0,1,1,1]}",
+      "rawSegmentOccurrences": 7,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 7,
+        "rationalVertices": 7,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 1,
+        "pointOnlyTrianglesOmitted": 5
+      },
+      "exactSourceEdges": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.4,
+            1.4
+          ]
+        ],
+        [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.4,
+            1.4
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ],
+            [
+              7,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              5
+            ],
+            [
+              7,
+              5
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [
+        {
+          "points": [
+            [
+              0.5,
+              0.5
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0.5,
+              0.5
+            ]
+          ],
+          "edgeKeys": [
+            "[\"[0.5,0.5]\",\"[1,0]\"]",
+            "[\"[0.5,0.5]\",\"[1,1]\"]",
+            "[\"[1,0]\",\"[1,1]\"]"
+          ]
+        }
+      ],
+      "bridges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.4,
+            1.4
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            0.4,
+            1.4
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ]
+      ],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00034",
+      "graph": {
+        "vertices": 6,
+        "uniqueEdges": 5,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 3,
+          "2": 2,
+          "3": 1
+        },
+        "maxDegree": 3,
+        "cycleRank": 0,
+        "elementarySimpleCycles": 0,
+        "bridges": 5,
+        "cycleWithTail": false,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":6,\"uniqueEdges\":5,\"components\":1,\"degreeHistogram\":{\"1\":3,\"2\":2,\"3\":1},\"maxDegree\":3,\"cycleRank\":0,\"elementarySimpleCycles\":0,\"bridges\":5,\"cycleWithTail\":false,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[],\"cycleEdgeMembership\":[0,0,0,0,0]}",
+      "rawSegmentOccurrences": 5,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 6,
+        "rationalVertices": 6,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 1,
+        "pointOnlyTrianglesOmitted": 2
+      },
+      "exactSourceEdges": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1.5,
+            0
+          ],
+          [
+            1.3333333333333333,
+            0.33333333333333337
+          ]
+        ],
+        [
+          [
+            1,
+            0.5
+          ],
+          [
+            1.3333333333333333,
+            0.33333333333333337
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [],
+      "bridges": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0.5
+          ],
+          [
+            1.3333333333333333,
+            0.33333333333333337
+          ]
+        ],
+        [
+          [
+            1.5,
+            0
+          ],
+          [
+            1.3333333333333333,
+            0.33333333333333337
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00060",
+      "graph": {
+        "vertices": 9,
+        "uniqueEdges": 8,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 4,
+          "2": 4,
+          "4": 1
+        },
+        "maxDegree": 4,
+        "cycleRank": 0,
+        "elementarySimpleCycles": 0,
+        "bridges": 8,
+        "cycleWithTail": false,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":9,\"uniqueEdges\":8,\"components\":1,\"degreeHistogram\":{\"1\":4,\"2\":4,\"4\":1},\"maxDegree\":4,\"cycleRank\":0,\"elementarySimpleCycles\":0,\"bridges\":8,\"cycleWithTail\":false,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[],\"cycleEdgeMembership\":[0,0,0,0,0,0,0,0]}",
+      "rawSegmentOccurrences": 8,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 9,
+        "rationalVertices": 9,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 0,
+        "pointOnlyTrianglesOmitted": 0
+      },
+      "exactSourceEdges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            1
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            1.5,
+            0
+          ],
+          [
+            1.3333333333333333,
+            0.33333333333333337
+          ]
+        ],
+        [
+          [
+            1,
+            0.5
+          ],
+          [
+            1.3333333333333333,
+            0.33333333333333337
+          ]
+        ],
+        [
+          [
+            0.5,
+            1
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [],
+      "bridges": [
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            0.5,
+            1
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            1
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0.5
+          ],
+          [
+            1.3333333333333333,
+            0.33333333333333337
+          ]
+        ],
+        [
+          [
+            1.5,
+            0
+          ],
+          [
+            1.3333333333333333,
+            0.33333333333333337
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00067",
+      "graph": {
+        "vertices": 7,
+        "uniqueEdges": 6,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 3,
+          "2": 3,
+          "3": 1
+        },
+        "maxDegree": 3,
+        "cycleRank": 0,
+        "elementarySimpleCycles": 0,
+        "bridges": 6,
+        "cycleWithTail": false,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":7,\"uniqueEdges\":6,\"components\":1,\"degreeHistogram\":{\"1\":3,\"2\":3,\"3\":1},\"maxDegree\":3,\"cycleRank\":0,\"elementarySimpleCycles\":0,\"bridges\":6,\"cycleWithTail\":false,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[],\"cycleEdgeMembership\":[0,0,0,0,0,0]}",
+      "rawSegmentOccurrences": 6,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 7,
+        "rationalVertices": 7,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 1,
+        "pointOnlyTrianglesOmitted": 2
+      },
+      "exactSourceEdges": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0.5,
+            1
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [],
+      "bridges": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            0.5,
+            1
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00076",
+      "graph": {
+        "vertices": 8,
+        "uniqueEdges": 7,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 3,
+          "2": 4,
+          "3": 1
+        },
+        "maxDegree": 3,
+        "cycleRank": 0,
+        "elementarySimpleCycles": 0,
+        "bridges": 7,
+        "cycleWithTail": false,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":8,\"uniqueEdges\":7,\"components\":1,\"degreeHistogram\":{\"1\":3,\"2\":4,\"3\":1},\"maxDegree\":3,\"cycleRank\":0,\"elementarySimpleCycles\":0,\"bridges\":7,\"cycleWithTail\":false,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[],\"cycleEdgeMembership\":[0,0,0,0,0,0,0]}",
+      "rawSegmentOccurrences": 7,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 8,
+        "rationalVertices": 8,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 1,
+        "pointOnlyTrianglesOmitted": 1
+      },
+      "exactSourceEdges": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1.6,
+            0.4
+          ]
+        ],
+        [
+          [
+            2,
+            0.5
+          ],
+          [
+            1.6,
+            0.4
+          ]
+        ],
+        [
+          [
+            0.5,
+            1
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [],
+      "bridges": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            0.5,
+            1
+          ],
+          [
+            0.33333333333333337,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1.6,
+            0.4
+          ]
+        ],
+        [
+          [
+            2,
+            0.5
+          ],
+          [
+            1.6,
+            0.4
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00094",
+      "graph": {
+        "vertices": 4,
+        "uniqueEdges": 3,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 3,
+          "3": 1
+        },
+        "maxDegree": 3,
+        "cycleRank": 0,
+        "elementarySimpleCycles": 0,
+        "bridges": 3,
+        "cycleWithTail": false,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":4,\"uniqueEdges\":3,\"components\":1,\"degreeHistogram\":{\"1\":3,\"3\":1},\"maxDegree\":3,\"cycleRank\":0,\"elementarySimpleCycles\":0,\"bridges\":3,\"cycleWithTail\":false,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[],\"cycleEdgeMembership\":[0,0,0]}",
+      "rawSegmentOccurrences": 4,
+      "coincidentDuplicateOccurrences": 1,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 4,
+        "rationalVertices": 4,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 0,
+        "pointOnlyTrianglesOmitted": 8
+      },
+      "exactSourceEdges": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [],
+      "bridges": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-ternary-00130",
+      "graph": {
+        "vertices": 5,
+        "uniqueEdges": 4,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 3,
+          "2": 1,
+          "3": 1
+        },
+        "maxDegree": 3,
+        "cycleRank": 0,
+        "elementarySimpleCycles": 0,
+        "bridges": 4,
+        "cycleWithTail": false,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":5,\"uniqueEdges\":4,\"components\":1,\"degreeHistogram\":{\"1\":3,\"2\":1,\"3\":1},\"maxDegree\":3,\"cycleRank\":0,\"elementarySimpleCycles\":0,\"bridges\":4,\"cycleWithTail\":false,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[],\"cycleEdgeMembership\":[0,0,0,0]}",
+      "rawSegmentOccurrences": 4,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 5,
+        "rationalVertices": 5,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 5,
+        "pointOnlyTrianglesOmitted": 4
+      },
+      "exactSourceEdges": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1.5,
+            0.5
+          ],
+          [
+            2,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [],
+      "bridges": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            1.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1.5,
+            0.5
+          ]
+        ],
+        [
+          [
+            1.5,
+            0.5
+          ],
+          [
+            2,
+            0.5
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-control-ordinary-cycle",
+      "graph": {
+        "vertices": 8,
+        "uniqueEdges": 8,
+        "components": 1,
+        "degreeHistogram": {
+          "2": 8
+        },
+        "maxDegree": 2,
+        "cycleRank": 1,
+        "elementarySimpleCycles": 1,
+        "bridges": 0,
+        "cycleWithTail": false,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":8,\"uniqueEdges\":8,\"components\":1,\"degreeHistogram\":{\"2\":8},\"maxDegree\":2,\"cycleRank\":1,\"elementarySimpleCycles\":1,\"bridges\":0,\"cycleWithTail\":false,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[8],\"cycleEdgeMembership\":[1,1,1,1,1,1,1,1]}",
+      "rawSegmentOccurrences": 8,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 8,
+        "rationalVertices": 8,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 0,
+        "pointOnlyTrianglesOmitted": 0
+      },
+      "exactSourceEdges": [
+        [
+          [
+            1,
+            0.5
+          ],
+          [
+            0.6666666666666666,
+            0.6666666666666666
+          ]
+        ],
+        [
+          [
+            0.5,
+            1
+          ],
+          [
+            0.6666666666666666,
+            0.6666666666666666
+          ]
+        ],
+        [
+          [
+            1.5,
+            1
+          ],
+          [
+            1.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        [
+          [
+            1,
+            0.5
+          ],
+          [
+            1.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        [
+          [
+            0.5,
+            1
+          ],
+          [
+            0.6666666666666666,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            0.6666666666666666,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            1.5,
+            1
+          ],
+          [
+            1.3333333333333333,
+            1.3333333333333333
+          ]
+        ],
+        [
+          [
+            1,
+            1.5
+          ],
+          [
+            1.3333333333333333,
+            1.3333333333333333
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              3,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              3
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [
+        {
+          "points": [
+            [
+              0.5,
+              1
+            ],
+            [
+              0.6666666666666666,
+              1.3333333333333333
+            ],
+            [
+              1,
+              1.5
+            ],
+            [
+              1.3333333333333333,
+              1.3333333333333333
+            ],
+            [
+              1.5,
+              1
+            ],
+            [
+              1.3333333333333333,
+              0.6666666666666666
+            ],
+            [
+              1,
+              0.5
+            ],
+            [
+              0.6666666666666666,
+              0.6666666666666666
+            ],
+            [
+              0.5,
+              1
+            ]
+          ],
+          "edgeKeys": [
+            "[\"[0.5,1]\",\"[0.6666666666666666,0.6666666666666666]\"]",
+            "[\"[0.5,1]\",\"[0.6666666666666666,1.3333333333333333]\"]",
+            "[\"[0.6666666666666666,0.6666666666666666]\",\"[1,0.5]\"]",
+            "[\"[0.6666666666666666,1.3333333333333333]\",\"[1,1.5]\"]",
+            "[\"[1,0.5]\",\"[1.3333333333333333,0.6666666666666666]\"]",
+            "[\"[1,1.5]\",\"[1.3333333333333333,1.3333333333333333]\"]",
+            "[\"[1.3333333333333333,0.6666666666666666]\",\"[1.5,1]\"]",
+            "[\"[1.3333333333333333,1.3333333333333333]\",\"[1.5,1]\"]"
+          ]
+        }
+      ],
+      "bridges": [],
+      "expectedEdgeDisjointCyclePartition": [
+        [
+          [
+            0.5,
+            1
+          ],
+          [
+            0.6666666666666666,
+            1.3333333333333333
+          ],
+          [
+            1,
+            1.5
+          ],
+          [
+            1.3333333333333333,
+            1.3333333333333333
+          ],
+          [
+            1.5,
+            1
+          ],
+          [
+            1.3333333333333333,
+            0.6666666666666666
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            0.6666666666666666,
+            0.6666666666666666
+          ],
+          [
+            0.5,
+            1
+          ]
+        ]
+      ],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-control-domain-open",
+      "graph": {
+        "vertices": 3,
+        "uniqueEdges": 2,
+        "components": 1,
+        "degreeHistogram": {
+          "1": 2,
+          "2": 1
+        },
+        "maxDegree": 2,
+        "cycleRank": 0,
+        "elementarySimpleCycles": 0,
+        "bridges": 2,
+        "cycleWithTail": false,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":3,\"uniqueEdges\":2,\"components\":1,\"degreeHistogram\":{\"1\":2,\"2\":1},\"maxDegree\":2,\"cycleRank\":0,\"elementarySimpleCycles\":0,\"bridges\":2,\"cycleWithTail\":false,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[],\"cycleEdgeMembership\":[0,0]}",
+      "rawSegmentOccurrences": 4,
+      "coincidentDuplicateOccurrences": 2,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 3,
+        "rationalVertices": 3,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 0,
+        "pointOnlyTrianglesOmitted": 8
+      },
+      "exactSourceEdges": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "independentRationalEdges": [
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      ],
+      "elementarySimpleCycles": [],
+      "bridges": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "expectedEdgeDisjointCyclePartition": [],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    },
+    {
+      "id": "raster-control-empty",
+      "graph": {
+        "vertices": 0,
+        "uniqueEdges": 0,
+        "components": 0,
+        "degreeHistogram": {},
+        "maxDegree": 0,
+        "cycleRank": 0,
+        "elementarySimpleCycles": 0,
+        "bridges": 0,
+        "cycleWithTail": false,
+        "sharedEdgeAlternatives": false
+      },
+      "structuralSignature": "{\"vertices\":0,\"uniqueEdges\":0,\"components\":0,\"degreeHistogram\":{},\"maxDegree\":0,\"cycleRank\":0,\"elementarySimpleCycles\":0,\"bridges\":0,\"cycleWithTail\":false,\"sharedEdgeAlternatives\":false,\"cycleLengths\":[],\"cycleEdgeMembership\":[]}",
+      "rawSegmentOccurrences": 0,
+      "coincidentDuplicateOccurrences": 0,
+      "extraction": {
+        "independentSupportMatch": true,
+        "exactIEEEVertices": 0,
+        "rationalVertices": 0,
+        "ieeeVertexFragmentation": 0,
+        "ieeeEdgeFragmentation": 0,
+        "allOnTrianglesOmitted": 0,
+        "pointOnlyTrianglesOmitted": 0
+      },
+      "exactSourceEdges": [],
+      "independentRationalEdges": [],
+      "elementarySimpleCycles": [],
+      "bridges": [],
+      "expectedEdgeDisjointCyclePartition": [],
+      "rationale": "All vertex-simple cycles have disjoint edge support; noncycle edges are bridges. Unique all-cycle graph partition, not an inferred high/low polygon convention.",
+      "scalarConvention": "Piecewise affine on four triangles per cell with arithmetic-mean centre. All-on triangles and point-only intersections omitted; on-level edges retained then deduplicated. No choice of high versus low regions."
+    }
+  ]
+}

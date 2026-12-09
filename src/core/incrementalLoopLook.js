@@ -405,3 +405,5 @@ class IncrementalLoopLook {
 }
 
 module.exports = IncrementalLoopLook;
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

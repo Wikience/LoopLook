@@ -133,3 +133,5 @@ if (require.main === module) {
     } else main(...process.argv.slice(2));
   } catch (error) { console.error(error); process.exitCode = 1; }
 }
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

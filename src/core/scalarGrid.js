@@ -52,3 +52,5 @@ module.exports = function scalarGrid(rows, columns, readSample) {
   };
   return sample;
 };
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

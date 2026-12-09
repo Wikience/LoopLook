@@ -1505,3 +1505,5 @@ function pointsEqual(a, b, epsilon) {
 }
 
 module.exports = TopologyAwareStripBuilder;
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

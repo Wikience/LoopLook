@@ -1,0 +1,449 @@
+{
+  "created": "2026-12-04T03:08:54.375Z",
+  "protocolSHA256": "8e77540b159c90068adeba3930e9f9826bcdad0c7c8be876e8c7c04df53f7e63",
+  "sourceSHA256": "c2d7aa1eeba0becac914f91876b2c9eb8e5a5f774b9112ddf4358c0c81efb7c4",
+  "sampleBytesSHA256": "d2057c712309685befe801999d275aaba46ff5bc5ca5ec2b6cd7f621bddc8a56",
+  "dimensions": {
+    "rows": 1060,
+    "cols": 1363
+  },
+  "candidates": {
+    "represented": 1444780,
+    "saddleCells": 8721,
+    "criticalSamples": 7873
+  },
+  "levels": [
+    {
+      "level": 64.20285034179688,
+      "reasons": [
+        {
+          "reason": "critical-represented-vertex-decile",
+          "location": {
+            "row": 1049,
+            "column": 260,
+            "rank": 787,
+            "candidates": 7873,
+            "decile": 1
+          }
+        }
+      ]
+    },
+    {
+      "level": 65.0463924407959,
+      "reasons": [
+        {
+          "reason": "critical-cell-mean-decile",
+          "location": {
+            "row": 1047,
+            "column": 247,
+            "rank": 872,
+            "candidates": 8721,
+            "decile": 1
+          }
+        }
+      ]
+    },
+    {
+      "level": 173.0889129638672,
+      "reasons": [
+        {
+          "reason": "critical-represented-vertex-decile",
+          "location": {
+            "row": 1050,
+            "column": 1259,
+            "rank": 1574,
+            "candidates": 7873,
+            "decile": 2
+          }
+        }
+      ]
+    },
+    {
+      "level": 191.3305206298828,
+      "reasons": [
+        {
+          "reason": "critical-cell-mean-decile",
+          "location": {
+            "row": 1015,
+            "column": 1313,
+            "rank": 1744,
+            "candidates": 8721,
+            "decile": 2
+          }
+        }
+      ]
+    },
+    {
+      "level": 397.8332824707031,
+      "reasons": [
+        {
+          "reason": "critical-represented-vertex-decile",
+          "location": {
+            "row": 1040,
+            "column": 1016,
+            "rank": 2361,
+            "candidates": 7873,
+            "decile": 3
+          }
+        }
+      ]
+    },
+    {
+      "level": 398.3427047729492,
+      "reasons": [
+        {
+          "reason": "critical-cell-mean-decile",
+          "location": {
+            "row": 949,
+            "column": 1162,
+            "rank": 2616,
+            "candidates": 8721,
+            "decile": 3
+          }
+        }
+      ]
+    },
+    {
+      "level": 469.3702392578125,
+      "reasons": [
+        {
+          "reason": "represented-sample-decile",
+          "location": {
+            "row": 446,
+            "column": 375,
+            "rank": 144477,
+            "candidates": 1444780,
+            "decile": 1
+          }
+        }
+      ]
+    },
+    {
+      "level": 500,
+      "reasons": [
+        {
+          "reason": "prior-control",
+          "location": null
+        }
+      ]
+    },
+    {
+      "level": 562.4314575195312,
+      "reasons": [
+        {
+          "reason": "critical-cell-mean-decile",
+          "location": {
+            "row": 18,
+            "column": 252,
+            "rank": 3488,
+            "candidates": 8721,
+            "decile": 4
+          }
+        }
+      ]
+    },
+    {
+      "level": 634.0750732421875,
+      "reasons": [
+        {
+          "reason": "critical-represented-vertex-decile",
+          "location": {
+            "row": 75,
+            "column": 289,
+            "rank": 3148,
+            "candidates": 7873,
+            "decile": 4
+          }
+        }
+      ]
+    },
+    {
+      "level": 777.152099609375,
+      "reasons": [
+        {
+          "reason": "represented-sample-decile",
+          "location": {
+            "row": 955,
+            "column": 947,
+            "rank": 288955,
+            "candidates": 1444780,
+            "decile": 2
+          }
+        }
+      ]
+    },
+    {
+      "level": 816.3655090332031,
+      "reasons": [
+        {
+          "reason": "critical-cell-mean-decile",
+          "location": {
+            "row": 867,
+            "column": 386,
+            "rank": 4360,
+            "candidates": 8721,
+            "decile": 5
+          }
+        }
+      ]
+    },
+    {
+      "level": 906.6062622070312,
+      "reasons": [
+        {
+          "reason": "critical-represented-vertex-decile",
+          "location": {
+            "row": 584,
+            "column": 188,
+            "rank": 3936,
+            "candidates": 7873,
+            "decile": 5
+          }
+        }
+      ]
+    },
+    {
+      "level": 984.1694946289062,
+      "reasons": [
+        {
+          "reason": "represented-sample-decile",
+          "location": {
+            "row": 164,
+            "column": 118,
+            "rank": 433433,
+            "candidates": 1444780,
+            "decile": 3
+          }
+        }
+      ]
+    },
+    {
+      "level": 1000,
+      "reasons": [
+        {
+          "reason": "prior-control",
+          "location": null
+        }
+      ]
+    },
+    {
+      "level": 1091.962890625,
+      "reasons": [
+        {
+          "reason": "critical-cell-mean-decile",
+          "location": {
+            "row": 924,
+            "column": 1109,
+            "rank": 5232,
+            "candidates": 8721,
+            "decile": 6
+          }
+        }
+      ]
+    },
+    {
+      "level": 1124.2625732421875,
+      "reasons": [
+        {
+          "reason": "critical-represented-vertex-decile",
+          "location": {
+            "row": 765,
+            "column": 875,
+            "rank": 4723,
+            "candidates": 7873,
+            "decile": 6
+          }
+        }
+      ]
+    },
+    {
+      "level": 1127.6116943359375,
+      "reasons": [
+        {
+          "reason": "represented-sample-decile",
+          "location": {
+            "row": 822,
+            "column": 498,
+            "rank": 577911,
+            "candidates": 1444780,
+            "decile": 4
+          }
+        }
+      ]
+    },
+    {
+      "level": 1260.9691162109375,
+      "reasons": [
+        {
+          "reason": "represented-sample-decile",
+          "location": {
+            "row": 913,
+            "column": 690,
+            "rank": 722389,
+            "candidates": 1444780,
+            "decile": 5
+          }
+        }
+      ]
+    },
+    {
+      "level": 1291.4162902832031,
+      "reasons": [
+        {
+          "reason": "critical-cell-mean-decile",
+          "location": {
+            "row": 862,
+            "column": 257,
+            "rank": 6104,
+            "candidates": 8721,
+            "decile": 7
+          }
+        }
+      ]
+    },
+    {
+      "level": 1343.4918212890625,
+      "reasons": [
+        {
+          "reason": "critical-represented-vertex-decile",
+          "location": {
+            "row": 770,
+            "column": 214,
+            "rank": 5510,
+            "candidates": 7873,
+            "decile": 7
+          }
+        }
+      ]
+    },
+    {
+      "level": 1375.24365234375,
+      "reasons": [
+        {
+          "reason": "represented-sample-decile",
+          "location": {
+            "row": 479,
+            "column": 142,
+            "rank": 866867,
+            "candidates": 1444780,
+            "decile": 6
+          }
+        }
+      ]
+    },
+    {
+      "level": 1458.1959838867188,
+      "reasons": [
+        {
+          "reason": "critical-cell-mean-decile",
+          "location": {
+            "row": 581,
+            "column": 951,
+            "rank": 6976,
+            "candidates": 8721,
+            "decile": 8
+          }
+        }
+      ]
+    },
+    {
+      "level": 1499.589111328125,
+      "reasons": [
+        {
+          "reason": "represented-sample-decile",
+          "location": {
+            "row": 105,
+            "column": 534,
+            "rank": 1011345,
+            "candidates": 1444780,
+            "decile": 7
+          }
+        }
+      ]
+    },
+    {
+      "level": 1500,
+      "reasons": [
+        {
+          "reason": "prior-control",
+          "location": null
+        }
+      ]
+    },
+    {
+      "level": 1530.860107421875,
+      "reasons": [
+        {
+          "reason": "critical-represented-vertex-decile",
+          "location": {
+            "row": 694,
+            "column": 497,
+            "rank": 6297,
+            "candidates": 7873,
+            "decile": 8
+          }
+        }
+      ]
+    },
+    {
+      "level": 1632.181640625,
+      "reasons": [
+        {
+          "reason": "represented-sample-decile",
+          "location": {
+            "row": 55,
+            "column": 551,
+            "rank": 1155823,
+            "candidates": 1444780,
+            "decile": 8
+          }
+        }
+      ]
+    },
+    {
+      "level": 1649.6331787109375,
+      "reasons": [
+        {
+          "reason": "critical-cell-mean-decile",
+          "location": {
+            "row": 737,
+            "column": 1273,
+            "rank": 7848,
+            "candidates": 8721,
+            "decile": 9
+          }
+        }
+      ]
+    },
+    {
+      "level": 1773.008056640625,
+      "reasons": [
+        {
+          "reason": "critical-represented-vertex-decile",
+          "location": {
+            "row": 279,
+            "column": 1279,
+            "rank": 7084,
+            "candidates": 7873,
+            "decile": 9
+          }
+        }
+      ]
+    },
+    {
+      "level": 1850.896240234375,
+      "reasons": [
+        {
+          "reason": "represented-sample-decile",
+          "location": {
+            "row": 148,
+            "column": 1309,
+            "rank": 1300301,
+            "candidates": 1444780,
+            "decile": 9
+          }
+        }
+      ]
+    }
+  ]
+}

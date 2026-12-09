@@ -54,3 +54,5 @@ class OrientationJunctions {
 }
 
 module.exports = OrientationJunctions;
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

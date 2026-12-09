@@ -176,3 +176,5 @@ function main() {
 if (require.main === module) {
   if (process.argv[2] === '--worker') worker(...process.argv.slice(3)); else main();
 }
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

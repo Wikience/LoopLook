@@ -614,3 +614,5 @@ describe.each(['replay', 'persistent'])('%s independent field evidence', mode =>
       .toBe('unresolved');
   });
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

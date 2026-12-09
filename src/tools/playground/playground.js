@@ -554,3 +554,5 @@ if (page === "lab") {
   };
   run("reset");
 }
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

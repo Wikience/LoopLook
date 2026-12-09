@@ -338,3 +338,5 @@ describe('persistent near reconstructions and scalar dependencies', () => {
     expect(publication.features).toHaveLength(1);
   });
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

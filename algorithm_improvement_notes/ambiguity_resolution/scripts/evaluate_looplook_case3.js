@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Bounded evaluation of the supervisor's B+C proposal, not a production selector.
+// Bounded evaluation of the B+C proposal, not a production selector.
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
@@ -169,3 +169,5 @@ function main() {
 }
 
 if (require.main === module) main();
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

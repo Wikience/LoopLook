@@ -158,3 +158,5 @@ function createFieldCheck(field, segments = [], proposals = []) {
 }
 
 module.exports = createFieldCheck;
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

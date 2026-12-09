@@ -70,3 +70,5 @@ describe('TopologyAwareStripBuilder GLUE-U repair', () => {
     expect(result.metadata.repairedPolygons).toBe(0);
   });
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

@@ -707,3 +707,5 @@ function isFinitePoint(point) {
 }
 
 module.exports = FullGridPolygonReference;
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

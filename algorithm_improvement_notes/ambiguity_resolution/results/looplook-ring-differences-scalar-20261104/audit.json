@@ -1,0 +1,1457 @@
+{
+  "completedAt": "2026-11-04T12:34:36.184Z",
+  "scriptHash": "bfb6e8a15007e97de6f45389e86fb55dea1df16b2c0c97b2526e6aad44027fbd",
+  "scope": "All differing rings at the two previously selected MSL/SP levels; exact component/edge audit",
+  "report": [
+    {
+      "dataset": "msl",
+      "input": "src/tools/visualize/msl.csv",
+      "inputHash": "ed8edf88c0107e86a1f3f8f6d4bf866cab108bbd42c19a48437a0c346a7a2bd7",
+      "level": 101194.7475,
+      "defaultRings": 198,
+      "sectorSelectedRings": 196,
+      "sectorPolicy": "Optional source-side above-level-sector convention, not independent scientific ground truth",
+      "records": [
+        {
+          "policy": "farthest-tight-no-repair",
+          "component": 1,
+          "sourceEdges": 28,
+          "nonDegreeTwo": [
+            {
+              "point": [
+                614.5,
+                35.5
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 35,
+                  "column": 614,
+                  "corners": [
+                    101196.31,
+                    101192.31,
+                    101196.81,
+                    101193.56
+                  ],
+                  "centre": 101194.7475
+                }
+              ],
+              "sectorEvidence": {
+                "level": 101194.7475,
+                "point": [
+                  35.5,
+                  614.5
+                ],
+                "status": "supported",
+                "reason": "alternating above-level sectors"
+              }
+            }
+          ],
+          "tiledRings": [
+            {
+              "hash": "d26032e055816c92b47f74f4214130582155f08e70a023d371549283bfebe547",
+              "edges": 14,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "accepted",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 28,
+                  "sharedEdges": 14
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 28,
+                  "ringEdgeOccurrences": 14
+                }
+              ]
+            },
+            {
+              "hash": "8147a1197fbc815842f60f1f67b57f7ce09ed06f10c50b43163d39b7949af144",
+              "edges": 14,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "accepted",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 28,
+                  "sharedEdges": 14
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 28,
+                  "ringEdgeOccurrences": 14
+                }
+              ]
+            }
+          ],
+          "referenceChains": [
+            {
+              "kind": "polygons",
+              "closureType": "natural_closed_polygon",
+              "edges": 28,
+              "validity": {
+                "valid": false,
+                "error": "Self-intersection at or near point (614.5, 35.5, NaN)"
+              },
+              "repeatedVertices": [
+                {
+                  "point": [
+                    614.5,
+                    35.5
+                  ],
+                  "first": 8,
+                  "again": 22
+                }
+              ],
+              "edgesInDifferingTiledRings": 28,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 35.5,
+                    "lon": 614.5
+                  },
+                  "candidateCount": 3,
+                  "selectedSegmentId": 2107
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "policy": "farthest-tight-no-repair",
+          "component": 80,
+          "sourceEdges": 16,
+          "nonDegreeTwo": [
+            {
+              "point": [
+                317.5,
+                222.5
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 222,
+                  "column": 317,
+                  "corners": [
+                    101189.31,
+                    101202.31,
+                    101191.56,
+                    101195.81
+                  ],
+                  "centre": 101194.7475
+                }
+              ],
+              "sectorEvidence": {
+                "level": 101194.7475,
+                "point": [
+                  222.5,
+                  317.5
+                ],
+                "status": "supported",
+                "reason": "alternating above-level sectors"
+              }
+            }
+          ],
+          "tiledRings": [
+            {
+              "hash": "c0d75355a8fe12dfdb13ef87537aa54be806a64592f74617380b3c6650877dab",
+              "edges": 8,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-incompatible",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [
+                    0
+                  ],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 16,
+                  "sharedEdges": 8
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 16,
+                  "ringEdgeOccurrences": 8
+                }
+              ]
+            },
+            {
+              "hash": "27284ed64f2b1d212b55327e4f810602fb6a8db4469bc3755c80ad8300e40127",
+              "edges": 8,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-incompatible",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [
+                    0
+                  ],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 16,
+                  "sharedEdges": 8
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 16,
+                  "ringEdgeOccurrences": 8
+                }
+              ]
+            }
+          ],
+          "referenceChains": [
+            {
+              "kind": "polygons",
+              "closureType": "natural_closed_polygon",
+              "edges": 16,
+              "validity": {
+                "valid": false,
+                "error": "Self-intersection at or near point (317.5, 222.5, NaN)"
+              },
+              "repeatedVertices": [
+                {
+                  "point": [
+                    317.5,
+                    222.5
+                  ],
+                  "first": 5,
+                  "again": 13
+                }
+              ],
+              "edgesInDifferingTiledRings": 16,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 222.5,
+                    "lon": 317.5
+                  },
+                  "candidateCount": 3,
+                  "selectedSegmentId": 19559
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "policy": "high-left-tight-no-repair",
+          "component": 80,
+          "sourceEdges": 16,
+          "nonDegreeTwo": [
+            {
+              "point": [
+                317.5,
+                222.5
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 222,
+                  "column": 317,
+                  "corners": [
+                    101189.31,
+                    101202.31,
+                    101191.56,
+                    101195.81
+                  ],
+                  "centre": 101194.7475
+                }
+              ],
+              "sectorEvidence": {
+                "level": 101194.7475,
+                "point": [
+                  222.5,
+                  317.5
+                ],
+                "status": "supported",
+                "reason": "alternating above-level sectors"
+              }
+            }
+          ],
+          "tiledRings": [
+            {
+              "hash": "c0d75355a8fe12dfdb13ef87537aa54be806a64592f74617380b3c6650877dab",
+              "edges": 8,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-incompatible",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [
+                    0
+                  ],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 16,
+                  "sharedEdges": 8
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 16,
+                  "ringEdgeOccurrences": 8
+                }
+              ]
+            },
+            {
+              "hash": "27284ed64f2b1d212b55327e4f810602fb6a8db4469bc3755c80ad8300e40127",
+              "edges": 8,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-incompatible",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [
+                    0
+                  ],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 16,
+                  "sharedEdges": 8
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 16,
+                  "ringEdgeOccurrences": 8
+                }
+              ]
+            }
+          ],
+          "referenceChains": [
+            {
+              "kind": "polygons",
+              "closureType": "natural_closed_polygon",
+              "edges": 16,
+              "validity": {
+                "valid": false,
+                "error": "Ring Self-intersection at or near point (317.5, 222.5, NaN)"
+              },
+              "repeatedVertices": [
+                {
+                  "point": [
+                    317.5,
+                    222.5
+                  ],
+                  "first": 5,
+                  "again": 13
+                }
+              ],
+              "edgesInDifferingTiledRings": 16,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 222.5,
+                    "lon": 317.5
+                  },
+                  "candidateCount": 3,
+                  "selectedSegmentId": 19560
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "sp",
+      "input": "dataset/two/sp.csv",
+      "inputHash": "a15b0a33c1a09033ba18bf1377af2253d1f1879ad8a528657c46ed7b80eb4efe",
+      "level": 100551.55,
+      "defaultRings": 495,
+      "sectorSelectedRings": 492,
+      "sectorPolicy": "Optional source-side above-level-sector convention, not independent scientific ground truth",
+      "records": [
+        {
+          "policy": "farthest-tight-no-repair",
+          "component": 100,
+          "sourceEdges": 25,
+          "nonDegreeTwo": [
+            {
+              "point": [
+                294,
+                143
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 142,
+                  "column": 293,
+                  "corners": [
+                    100669.55,
+                    100672.55,
+                    100551.55,
+                    100541.55
+                  ],
+                  "centre": 100608.8
+                },
+                {
+                  "row": 142,
+                  "column": 294,
+                  "corners": [
+                    100672.55,
+                    100616.55,
+                    100533.55,
+                    100551.55
+                  ],
+                  "centre": 100593.55
+                },
+                {
+                  "row": 143,
+                  "column": 293,
+                  "corners": [
+                    100541.55,
+                    100551.55,
+                    100560.55,
+                    100624.55
+                  ],
+                  "centre": 100569.55
+                },
+                {
+                  "row": 143,
+                  "column": 294,
+                  "corners": [
+                    100551.55,
+                    100533.55,
+                    100468.55,
+                    100560.55
+                  ],
+                  "centre": 100528.55
+                }
+              ],
+              "sectorEvidence": {
+                "level": 100551.55,
+                "point": [
+                  143,
+                  294
+                ],
+                "status": "supported",
+                "reason": "alternating above-level sectors"
+              }
+            }
+          ],
+          "tiledRings": [
+            {
+              "hash": "96362def1666752a84a5a47d423d5d7d47f95c63d56278c370475f4df08e9532",
+              "edges": 17,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-incompatible",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [
+                    0
+                  ],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 25,
+                  "sharedEdges": 17
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 25,
+                  "ringEdgeOccurrences": 17
+                }
+              ]
+            },
+            {
+              "hash": "8a1cc610947f9cebf00fbbf7ed1daaa72b98fe9398c04998e759ac0f0a0a15e2",
+              "edges": 8,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-incompatible",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [
+                    0
+                  ],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 25,
+                  "sharedEdges": 8
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 25,
+                  "ringEdgeOccurrences": 8
+                }
+              ]
+            }
+          ],
+          "referenceChains": [
+            {
+              "kind": "polygons",
+              "closureType": "natural_closed_polygon",
+              "edges": 25,
+              "validity": {
+                "valid": false,
+                "error": "Self-intersection at or near point (294, 143, NaN)"
+              },
+              "repeatedVertices": [
+                {
+                  "point": [
+                    294,
+                    143
+                  ],
+                  "first": 6,
+                  "again": 23
+                }
+              ],
+              "edgesInDifferingTiledRings": 25,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 143,
+                    "lon": 294
+                  },
+                  "candidateCount": 3,
+                  "selectedSegmentId": 19685
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "policy": "farthest-tight-no-repair",
+          "component": 9,
+          "sourceEdges": 11498,
+          "nonDegreeTwo": [
+            {
+              "point": [
+                0,
+                44.625
+              ],
+              "degree": 1,
+              "cells": [
+                {
+                  "row": 44,
+                  "column": 0,
+                  "corners": [
+                    100581.55,
+                    100590.55,
+                    100548.55,
+                    100533.55
+                  ],
+                  "centre": 100563.55
+                }
+              ]
+            },
+            {
+              "point": [
+                458.5,
+                276.5
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 276,
+                  "column": 458,
+                  "corners": [
+                    100555.55,
+                    100551.55,
+                    100560.55,
+                    100538.55
+                  ],
+                  "centre": 100551.55
+                }
+              ],
+              "sectorEvidence": {
+                "level": 100551.55,
+                "point": [
+                  276.5,
+                  458.5
+                ],
+                "status": "unknown",
+                "reason": "unsupported_degree_or_scalar_side"
+              }
+            },
+            {
+              "point": [
+                459,
+                276
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 275,
+                  "column": 459,
+                  "corners": [
+                    100572.55,
+                    100547.55,
+                    100544.55,
+                    100551.55
+                  ],
+                  "centre": 100554.05
+                },
+                {
+                  "row": 276,
+                  "column": 458,
+                  "corners": [
+                    100555.55,
+                    100551.55,
+                    100560.55,
+                    100538.55
+                  ],
+                  "centre": 100551.55
+                },
+                {
+                  "row": 276,
+                  "column": 459,
+                  "corners": [
+                    100551.55,
+                    100544.55,
+                    100551.55,
+                    100560.55
+                  ],
+                  "centre": 100552.05
+                }
+              ],
+              "sectorEvidence": {
+                "level": 100551.55,
+                "point": [
+                  276,
+                  459
+                ],
+                "status": "unknown",
+                "reason": "unsupported_degree_or_scalar_side"
+              }
+            },
+            {
+              "point": [
+                0,
+                336.51605231866824
+              ],
+              "degree": 1,
+              "cells": [
+                {
+                  "row": 336,
+                  "column": 0,
+                  "corners": [
+                    100117.55,
+                    100977.55,
+                    101215.55,
+                    100958.55
+                  ],
+                  "centre": 100817.3
+                }
+              ]
+            }
+          ],
+          "tiledRings": [
+            {
+              "hash": "b5101528b6c952783d9bf223c3bde4d492dd324fdc7b248e282fe52c88107775",
+              "edges": 14,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-unknown",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [],
+                  "unknownVertices": [
+                    0
+                  ]
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "unclosed",
+                  "edges": 7879,
+                  "sharedEdges": 14
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "unclosed",
+                  "closureType": "unclosed_part",
+                  "totalEdges": 7879,
+                  "ringEdgeOccurrences": 14
+                }
+              ]
+            }
+          ],
+          "referenceChains": [
+            {
+              "kind": "unclosed",
+              "closureType": "unclosed_part",
+              "edges": 7879,
+              "validity": null,
+              "repeatedVertices": [
+                {
+                  "point": [
+                    459,
+                    276
+                  ],
+                  "first": 0,
+                  "again": 14
+                }
+              ],
+              "edgesInDifferingTiledRings": 14,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 276.5,
+                    "lon": 458.5
+                  },
+                  "candidateCount": 2,
+                  "selectedSegmentId": 34848
+                },
+                {
+                  "point": {
+                    "lat": 276,
+                    "lon": 459
+                  },
+                  "candidateCount": 2,
+                  "selectedSegmentId": 34771
+                }
+              ]
+            },
+            {
+              "kind": "unclosed",
+              "closureType": "unclosed_part",
+              "edges": 3619,
+              "validity": null,
+              "repeatedVertices": [],
+              "edgesInDifferingTiledRings": 0,
+              "decisions": []
+            }
+          ]
+        },
+        {
+          "policy": "farthest-tight-no-repair",
+          "component": 0,
+          "sourceEdges": 14652,
+          "nonDegreeTwo": [
+            {
+              "point": [
+                0,
+                17.35
+              ],
+              "degree": 1,
+              "cells": [
+                {
+                  "row": 17,
+                  "column": 0,
+                  "corners": [
+                    100544.55,
+                    100553.55,
+                    100572.55,
+                    100564.55
+                  ],
+                  "centre": 100558.8
+                }
+              ]
+            },
+            {
+              "point": [
+                754,
+                155
+              ],
+              "degree": 3,
+              "cells": [
+                {
+                  "row": 154,
+                  "column": 754,
+                  "corners": [
+                    100512.55,
+                    100522.55,
+                    100551.55,
+                    100551.55
+                  ],
+                  "centre": 100534.55
+                },
+                {
+                  "row": 155,
+                  "column": 753,
+                  "corners": [
+                    100542.55,
+                    100551.55,
+                    100586.55,
+                    100570.55
+                  ],
+                  "centre": 100562.8
+                },
+                {
+                  "row": 155,
+                  "column": 754,
+                  "corners": [
+                    100551.55,
+                    100551.55,
+                    100595.55,
+                    100586.55
+                  ],
+                  "centre": 100571.3
+                }
+              ]
+            },
+            {
+              "point": [
+                755,
+                155
+              ],
+              "degree": 3,
+              "cells": [
+                {
+                  "row": 154,
+                  "column": 754,
+                  "corners": [
+                    100512.55,
+                    100522.55,
+                    100551.55,
+                    100551.55
+                  ],
+                  "centre": 100534.55
+                },
+                {
+                  "row": 154,
+                  "column": 755,
+                  "corners": [
+                    100522.55,
+                    100541.55,
+                    100573.55,
+                    100551.55
+                  ],
+                  "centre": 100547.3
+                },
+                {
+                  "row": 155,
+                  "column": 754,
+                  "corners": [
+                    100551.55,
+                    100551.55,
+                    100595.55,
+                    100586.55
+                  ],
+                  "centre": 100571.3
+                }
+              ]
+            },
+            {
+              "point": [
+                1168.5,
+                338.5
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 338,
+                  "column": 1168,
+                  "corners": [
+                    100531.55,
+                    100696.55,
+                    100260.55,
+                    100717.55
+                  ],
+                  "centre": 100551.55
+                }
+              ],
+              "sectorEvidence": {
+                "level": 100551.55,
+                "point": [
+                  338.5,
+                  1168.5
+                ],
+                "status": "supported",
+                "reason": "alternating above-level sectors"
+              }
+            },
+            {
+              "point": [
+                1439,
+                155.312
+              ],
+              "degree": 1,
+              "cells": [
+                {
+                  "row": 155,
+                  "column": 1438,
+                  "corners": [
+                    100505.55,
+                    100473.55,
+                    100723.55,
+                    100763.55
+                  ],
+                  "centre": 100616.55
+                }
+              ]
+            }
+          ],
+          "tiledRings": [
+            {
+              "hash": "bf905cb2c0e92263c5594e9ab1fa4c5e08eb9d4cb50d27889cdb3e57ce5b6070",
+              "edges": 10,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "accepted",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "unclosed",
+                  "edges": 14652,
+                  "sharedEdges": 10
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "unclosed",
+                  "closureType": "unclosed_part",
+                  "totalEdges": 14652,
+                  "ringEdgeOccurrences": 10
+                }
+              ]
+            }
+          ],
+          "referenceChains": [
+            {
+              "kind": "unclosed",
+              "closureType": "unclosed_part",
+              "edges": 14652,
+              "validity": null,
+              "repeatedVertices": [
+                {
+                  "point": [
+                    1168.5,
+                    338.5
+                  ],
+                  "first": 3368,
+                  "again": 3378
+                }
+              ],
+              "edgesInDifferingTiledRings": 10,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 338.5,
+                    "lon": 1168.5
+                  },
+                  "candidateCount": 3,
+                  "selectedSegmentId": 41447
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "policy": "high-left-tight-no-repair",
+          "component": 100,
+          "sourceEdges": 25,
+          "nonDegreeTwo": [
+            {
+              "point": [
+                294,
+                143
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 142,
+                  "column": 293,
+                  "corners": [
+                    100669.55,
+                    100672.55,
+                    100551.55,
+                    100541.55
+                  ],
+                  "centre": 100608.8
+                },
+                {
+                  "row": 142,
+                  "column": 294,
+                  "corners": [
+                    100672.55,
+                    100616.55,
+                    100533.55,
+                    100551.55
+                  ],
+                  "centre": 100593.55
+                },
+                {
+                  "row": 143,
+                  "column": 293,
+                  "corners": [
+                    100541.55,
+                    100551.55,
+                    100560.55,
+                    100624.55
+                  ],
+                  "centre": 100569.55
+                },
+                {
+                  "row": 143,
+                  "column": 294,
+                  "corners": [
+                    100551.55,
+                    100533.55,
+                    100468.55,
+                    100560.55
+                  ],
+                  "centre": 100528.55
+                }
+              ],
+              "sectorEvidence": {
+                "level": 100551.55,
+                "point": [
+                  143,
+                  294
+                ],
+                "status": "supported",
+                "reason": "alternating above-level sectors"
+              }
+            }
+          ],
+          "tiledRings": [
+            {
+              "hash": "96362def1666752a84a5a47d423d5d7d47f95c63d56278c370475f4df08e9532",
+              "edges": 17,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-incompatible",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [
+                    0
+                  ],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 25,
+                  "sharedEdges": 17
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 25,
+                  "ringEdgeOccurrences": 17
+                }
+              ]
+            },
+            {
+              "hash": "8a1cc610947f9cebf00fbbf7ed1daaa72b98fe9398c04998e759ac0f0a0a15e2",
+              "edges": 8,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-incompatible",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [
+                    0
+                  ],
+                  "unknownVertices": []
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "polygons",
+                  "edges": 25,
+                  "sharedEdges": 8
+                }
+              ],
+              "containedIn": [
+                {
+                  "kind": "polygons",
+                  "closureType": "natural_closed_polygon",
+                  "totalEdges": 25,
+                  "ringEdgeOccurrences": 8
+                }
+              ]
+            }
+          ],
+          "referenceChains": [
+            {
+              "kind": "polygons",
+              "closureType": "natural_closed_polygon",
+              "edges": 25,
+              "validity": {
+                "valid": false,
+                "error": "Ring Self-intersection at or near point (294, 143, NaN)"
+              },
+              "repeatedVertices": [
+                {
+                  "point": [
+                    294,
+                    143
+                  ],
+                  "first": 6,
+                  "again": 23
+                }
+              ],
+              "edgesInDifferingTiledRings": 25,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 143,
+                    "lon": 294
+                  },
+                  "candidateCount": 3,
+                  "selectedSegmentId": 19844
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "policy": "high-left-tight-no-repair",
+          "component": 9,
+          "sourceEdges": 11498,
+          "nonDegreeTwo": [
+            {
+              "point": [
+                0,
+                44.625
+              ],
+              "degree": 1,
+              "cells": [
+                {
+                  "row": 44,
+                  "column": 0,
+                  "corners": [
+                    100581.55,
+                    100590.55,
+                    100548.55,
+                    100533.55
+                  ],
+                  "centre": 100563.55
+                }
+              ]
+            },
+            {
+              "point": [
+                458.5,
+                276.5
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 276,
+                  "column": 458,
+                  "corners": [
+                    100555.55,
+                    100551.55,
+                    100560.55,
+                    100538.55
+                  ],
+                  "centre": 100551.55
+                }
+              ],
+              "sectorEvidence": {
+                "level": 100551.55,
+                "point": [
+                  276.5,
+                  458.5
+                ],
+                "status": "unknown",
+                "reason": "unsupported_degree_or_scalar_side"
+              }
+            },
+            {
+              "point": [
+                459,
+                276
+              ],
+              "degree": 4,
+              "cells": [
+                {
+                  "row": 275,
+                  "column": 459,
+                  "corners": [
+                    100572.55,
+                    100547.55,
+                    100544.55,
+                    100551.55
+                  ],
+                  "centre": 100554.05
+                },
+                {
+                  "row": 276,
+                  "column": 458,
+                  "corners": [
+                    100555.55,
+                    100551.55,
+                    100560.55,
+                    100538.55
+                  ],
+                  "centre": 100551.55
+                },
+                {
+                  "row": 276,
+                  "column": 459,
+                  "corners": [
+                    100551.55,
+                    100544.55,
+                    100551.55,
+                    100560.55
+                  ],
+                  "centre": 100552.05
+                }
+              ],
+              "sectorEvidence": {
+                "level": 100551.55,
+                "point": [
+                  276,
+                  459
+                ],
+                "status": "unknown",
+                "reason": "unsupported_degree_or_scalar_side"
+              }
+            },
+            {
+              "point": [
+                0,
+                336.51605231866824
+              ],
+              "degree": 1,
+              "cells": [
+                {
+                  "row": 336,
+                  "column": 0,
+                  "corners": [
+                    100117.55,
+                    100977.55,
+                    101215.55,
+                    100958.55
+                  ],
+                  "centre": 100817.3
+                }
+              ]
+            }
+          ],
+          "tiledRings": [
+            {
+              "hash": "b5101528b6c952783d9bf223c3bde4d492dd324fdc7b248e282fe52c88107775",
+              "edges": 14,
+              "validity": {
+                "valid": true,
+                "error": null
+              },
+              "allEdgesPresentInSourceAndReference": true,
+              "sectorSelection": {
+                "status": "scalar-unknown",
+                "evidence": {
+                  "convention": "above-level sectors at alternating degree-four junctions",
+                  "incompatibleVertices": [],
+                  "unknownVertices": [
+                    0
+                  ]
+                }
+              },
+              "coveringParts": [
+                {
+                  "kind": "unclosed",
+                  "edges": 5,
+                  "sharedEdges": 5
+                },
+                {
+                  "kind": "unclosed",
+                  "edges": 9,
+                  "sharedEdges": 9
+                }
+              ],
+              "containedIn": []
+            }
+          ],
+          "referenceChains": [
+            {
+              "kind": "unclosed",
+              "closureType": "unresolved_junction_part",
+              "edges": 7864,
+              "validity": null,
+              "repeatedVertices": [],
+              "edgesInDifferingTiledRings": 0,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 276.5,
+                    "lon": 458.5
+                  },
+                  "candidateCount": 2,
+                  "selectedSegmentId": null
+                }
+              ]
+            },
+            {
+              "kind": "unclosed",
+              "closureType": "unresolved_junction_part",
+              "edges": 3619,
+              "validity": null,
+              "repeatedVertices": [],
+              "edgesInDifferingTiledRings": 0,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 276.5,
+                    "lon": 458.5
+                  },
+                  "candidateCount": 1,
+                  "selectedSegmentId": null
+                }
+              ]
+            },
+            {
+              "kind": "unclosed",
+              "closureType": "unresolved_junction_part",
+              "edges": 5,
+              "validity": null,
+              "repeatedVertices": [],
+              "edgesInDifferingTiledRings": 5,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 276,
+                    "lon": 459
+                  },
+                  "candidateCount": 2,
+                  "selectedSegmentId": null
+                }
+              ]
+            },
+            {
+              "kind": "unclosed",
+              "closureType": "unresolved_junction_part",
+              "edges": 9,
+              "validity": null,
+              "repeatedVertices": [],
+              "edgesInDifferingTiledRings": 9,
+              "decisions": [
+                {
+                  "point": {
+                    "lat": 276,
+                    "lon": 459
+                  },
+                  "candidateCount": 1,
+                  "selectedSegmentId": null
+                }
+              ]
+            },
+            {
+              "kind": "unclosed",
+              "closureType": "unresolved_junction_part",
+              "edges": 1,
+              "validity": null,
+              "repeatedVertices": [],
+              "edgesInDifferingTiledRings": 0,
+              "decisions": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

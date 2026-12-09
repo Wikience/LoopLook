@@ -58,3 +58,5 @@ write('manifest.json', { completedAt: new Date().toISOString(),
   scope: 'Analytic full-grid endpoint mutation and evidence lifecycle; not a real-data accuracy result', steps });
 console.log(JSON.stringify({ steps: steps.length, exactFullGridRingRecovered: true,
   missingContextRetracts: true, sourceWithdrawalRetracts: true }));
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

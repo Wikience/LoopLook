@@ -1,0 +1,33 @@
+{
+  "started": "2026-11-28T17:24:20.600Z",
+  "source": "dem_data/native_window_20261127/USGS_n59w135_native_zero_free_1363x1060.tif",
+  "sourceHash": "c2d7aa1eeba0becac914f91876b2c9eb8e5a5f774b9112ddf4358c0c81efb7c4",
+  "dimensions": {
+    "rows": 1060,
+    "cols": 1363
+  },
+  "levels": [
+    500,
+    1000,
+    1500
+  ],
+  "levelRule": "Predetermined 500, 1000, 1500 metre elevation bands; not selected from contour outcomes.",
+  "tileSize": 128,
+  "maxStates": 20000,
+  "seed": 20261103,
+  "scalarSelection": false,
+  "repair": false,
+  "coordinateContract": "Grid coordinates (column,row), row increases southward. No global pole/antimeridian normalization. Geographic sample centres follow the input GeoTIFF transform; outputs here remain in index space.",
+  "scope": "First native-resolution DEM trial. Single tile size, three fixed levels, three arrival orders; no performance comparison or independent scalar-region ground truth.",
+  "codeHashes": {
+    "src/algorithms/tiled/topology-aware-strip.js": "6e36ed8050d08704906dd43b7ece31236d80261c0fe1386fc657f009d520ab5e",
+    "src/core/conrec.js": "15eab1046abf49278b42988010b16fa7ba4d19ff76ea55df259fba5e70ac25e8",
+    "src/core/loopLook.js": "4505cdd0eb9d73efd1e14c721109f268c137c73bf9979d6f846524e7344012a9",
+    "src/core/loopLookGraph.js": "2c5d3dc134d26a547790c53111acfe5a56014649dbf543150c5736a01a4d7f80",
+    "src/core/loopLookEvidence.js": "0a2691962d5df3baa400561b3a5c34b8ee05bdb68ee46ff97d35970e4369d3d9",
+    "src/core/orientationJunctions.js": "7a47742992b34455618f3f85546f770226cfc00fd455bf57f2d686efb523c23c",
+    "src/algorithms/standard/full-grid-polygon-reference.js": "b9888410b942c0a792cdf688bcded2dba985a13f7caec67c4f70054b3ede0873",
+    "src/algorithms/standard/zalipynis-polygon-reference.js": "de6b07857fc09a64873f206eee3954d0a6aca10dc6bb3d31f17265ff7b3884d6",
+    "dem_data/native_window_20261127/evaluate.js": "dbdf672b62782a4dae5752a00ea67a5c640f751689d4fcaab5dc75825c50bbc3"
+  }
+}

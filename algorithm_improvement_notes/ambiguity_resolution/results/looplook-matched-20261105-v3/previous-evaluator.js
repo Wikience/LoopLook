@@ -363,3 +363,5 @@ if (require.main === module) {
   else main(process.argv[2]);
 }
 module.exports = { engine, publish, measure, sampleBoundaries, signature, extractTrace, correctness };
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

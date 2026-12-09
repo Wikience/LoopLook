@@ -106,3 +106,5 @@ function applyEvidence(candidates, segments, { scalarSelection = false, nearEndp
 }
 
 module.exports = applyEvidence;
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

@@ -322,3 +322,5 @@ if (require.main === module) {
   work.catch(error => { console.error(error.stack); process.exitCode = 1; });
 }
 module.exports = { ringHash, coordinateEdge, maintained, reachableBuffers, transition };
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

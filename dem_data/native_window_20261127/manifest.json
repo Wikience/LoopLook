@@ -1,0 +1,51 @@
+{
+  "verified_utc": "2026-11-27T07:58:53.249143+00:00",
+  "gdal_version": "GDAL 3.8.4, released 2024/02/08",
+  "source_url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/2/TIFF/historical/n59w135/USGS_2_n59w135_20250513.tif",
+  "metadata_url": "https://thor-f5.er.usgs.gov/ngtoc/metadata/waf/elevation/2_arc-second/geotiff/AK_Juneau_Landslide_2021_D21/USGS_2_n59w135_20250513.xml",
+  "pixel_window_xywh": [
+    441,
+    0,
+    1363,
+    1060
+  ],
+  "geotransform": [
+    -134.7583333329396,
+    0.0005555555547099593,
+    0.0,
+    59.00333333266809,
+    0.0,
+    -0.0005555555547099593
+  ],
+  "crs": "4269",
+  "nodata": -999999.0,
+  "samples": 1444780,
+  "range_m": [
+    1.7129736865073575e-11,
+    2436.032470703125
+  ],
+  "sample_bytes_sha256": "d2057c712309685befe801999d275aaba46ff5bc5ca5ec2b6cd7f621bddc8a56",
+  "source_sample_bytes_equal": true,
+  "source_mask_bytes_equal": true,
+  "zeros_nonfinite_nodata_or_mask_invalid": 0,
+  "processing": "Pixel-window selection only; unchanged Float32 samples, CRS and pixel spacing. Lossless DEFLATE storage. No resampling, filling or geometry repair.",
+  "limits": "Zero-free, not a certified inland mask. Near-zero elevations remain. Published validity is not independent physical ground truth.",
+  "files": {
+    "USGS_2_n59w135_20250513.tif": {
+      "sha256": "5e950c183a0e2484a53cba50a7a56218843a79af91c9b4274fd968d529f53b2d",
+      "bytes": 12464381
+    },
+    "USGS_2_n59w135_20250513.xml": {
+      "sha256": "7cd43380f0c8481ca2aed4b37eae2a0bdaf98caa533774c2f2d24d4f26389779",
+      "bytes": 13014
+    },
+    "USGS_n59w135_native_zero_free_1363x1060.tif": {
+      "sha256": "c2d7aa1eeba0becac914f91876b2c9eb8e5a5f774b9112ddf4358c0c81efb7c4",
+      "bytes": 3502228
+    },
+    "prepare_window.py": {
+      "sha256": "835e3b7acf6338d41d0ea0ccb2a4757c12550caff5ba511253ffeb07badca8d2",
+      "bytes": 3800
+    }
+  }
+}

@@ -65,3 +65,5 @@ for (const continuationRule of ['farthest', 'high-left']) {
 }
 summary.completedAt = new Date().toISOString();
 write('comparison.json', summary);
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

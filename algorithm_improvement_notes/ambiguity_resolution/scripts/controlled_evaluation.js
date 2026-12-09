@@ -122,3 +122,5 @@ if (require.main === module) {
 }
 
 module.exports = { intersectTriangle, expectedGridSegments, coverageDifference, evaluate };
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

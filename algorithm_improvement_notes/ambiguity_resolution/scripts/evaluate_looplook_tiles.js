@@ -14,8 +14,8 @@ const output = process.argv[2];
 if (!output || fs.existsSync(output)) throw new Error('Provide a NEW output directory');
 const args = process.argv.slice(3);
 const dataset = args.find(a => a.startsWith('--dataset='))?.split('=')[1] || 'msl';
-const inputs = { msl: 'src/tools/visualize/msl.csv', sp: 'dataset/two/sp.csv', sst: 'dataset/one/sst.csv' };
-assert(inputs[dataset], 'dataset must be msl, sp or sst');
+const inputs = { msl: 'src/tools/visualize/msl.csv', sp: 'dataset/two/sp.csv' };
+assert(inputs[dataset], 'dataset must be msl or sp');
 const orders = args.find(a => a.startsWith('--orders='))?.split('=')[1].split(',')
   || (args.includes('--original-only') ? ['original'] : ['original', 'reverse', 'shuffle', 'withheld']);
 assert(orders.length && orders.every(o => ['original', 'reverse', 'shuffle', 'withheld'].includes(o)));
@@ -184,3 +184,5 @@ for (const size of sizes) {
 }
 manifest.completedAt = new Date().toISOString();
 write('manifest.json', manifest);
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

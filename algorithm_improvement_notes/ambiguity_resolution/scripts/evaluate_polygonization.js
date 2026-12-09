@@ -227,7 +227,7 @@ function main() {
   fs.mkdirSync(output, { recursive: false });
   const fixtures = controls();
   const datasets = scope === 'full' ? [
-    ['msl', 'src/tools/visualize/msl.csv'], ['sp', 'dataset/two/sp.csv'], ['sst', 'dataset/one/sst.csv'],
+    ['msl', 'src/tools/visualize/msl.csv'], ['sp', 'dataset/two/sp.csv'],
   ].map(([name, file]) => {
     const data = loadGrid(file);
     assert.equal(data.rows, 721); assert.equal(data.cols, 1440);
@@ -263,3 +263,5 @@ function main() {
 
 if (require.main === module) main();
 module.exports = { controls, scalarAt, assemble, summarize, uniqueSegments };
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

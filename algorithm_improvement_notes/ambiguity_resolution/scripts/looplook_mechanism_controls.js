@@ -301,3 +301,5 @@ if (require.main === module) {
       snapshotsChecked: report.snapshotsChecked, output }));
   } else process.stdout.write(json);
 }
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

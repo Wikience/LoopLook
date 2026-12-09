@@ -126,3 +126,5 @@ describe('TopologyAwareStripBuilder component lifecycle', () => {
     expect(computedMarkers).toEqual([1, 1, 2]);
   });
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

@@ -135,3 +135,5 @@ describe('TopologyAwareStripBuilder endpoint context', () => {
     expect(geojson.metadata.graph.longitudeTopology.canonicalizedNodeUseCount).toBeGreaterThan(0);
   });
 });
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis

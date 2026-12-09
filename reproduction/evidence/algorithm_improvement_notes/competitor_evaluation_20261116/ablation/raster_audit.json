@@ -1,0 +1,4498 @@
+{
+  "geos": "3.13.1",
+  "sha256": "059b07e7e042c5e6c346f801d0ee33626366503a9fcf2e1a5e4a08619bc477c7",
+  "scope": "Exact finite graph cycle boundaries only; not independent physical plateau regions. Independent rational support/oracle provenance in independent_oracles.json.",
+  "summary": {
+    "looplookBounded": {
+      "traces": 45,
+      "match": 27,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 0
+    },
+    "looplookDefault": {
+      "traces": 45,
+      "match": 45,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 18
+    },
+    "legacyFirst": {
+      "traces": 45,
+      "match": 24,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 0
+    },
+    "legacyFarthest": {
+      "traces": 45,
+      "match": 24,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 0
+    },
+    "sameInputfirst": {
+      "traces": 45,
+      "match": 27,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 0
+    },
+    "sameInputfarthest": {
+      "traces": 45,
+      "match": 27,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 0
+    },
+    "looplook-false": {
+      "traces": 45,
+      "match": 45,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 18
+    },
+    "looplook-bounded-side": {
+      "traces": 45,
+      "match": 27,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 0
+    },
+    "noBranch": {
+      "traces": 45,
+      "match": 27,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 0
+    },
+    "noBranchNoScalar": {
+      "traces": 45,
+      "match": 33,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 6
+    },
+    "d3": {
+      "traces": 45,
+      "match": 24,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 0,
+      "unsupported": 3
+    },
+    "d3Split": {
+      "traces": 42,
+      "match": 24,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 0
+    },
+    "gdal": {
+      "traces": 45,
+      "match": 30,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 3
+    },
+    "gdalSplit": {
+      "traces": 45,
+      "match": 30,
+      "invalidStates": 0,
+      "cycleTailTraces": 18,
+      "cycleTailMatches": 3
+    }
+  },
+  "tileSnapshotValidity": {
+    "looplook": {
+      "states": 405,
+      "polygonAppearances": 3,
+      "invalidStates": 0
+    },
+    "looplookDefault": {
+      "states": 405,
+      "polygonAppearances": 35,
+      "invalidStates": 0
+    },
+    "legacyFirst": {
+      "states": 405,
+      "polygonAppearances": 0,
+      "invalidStates": 0
+    },
+    "legacyFarthest": {
+      "states": 405,
+      "polygonAppearances": 0,
+      "invalidStates": 0
+    }
+  },
+  "checks": [
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00086",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00095",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00104",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00114",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00128",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00147",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00034",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00060",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00067",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00076",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00094",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-ternary-00130",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": false,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-ordinary-cycle",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-domain-open",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "original",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "reverse",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "looplookBounded",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "looplookDefault",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "legacyFirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "legacyFarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "sameInputfirst",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "sameInputfarthest",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "looplook-false",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "looplook-bounded-side",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "noBranch",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "noBranchNoScalar",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "d3",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "d3Split",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "gdal",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    },
+    {
+      "case": "raster-control-empty",
+      "order": "shuffle",
+      "method": "gdalSplit",
+      "matchesGraphCycles": true,
+      "invalid": 0
+    }
+  ]
+}

@@ -13,7 +13,6 @@ const ROOT = path.resolve(__dirname, '../../..');
 const DATASETS = {
   msl: { file: 'src/tools/visualize/msl.csv', units: 'Pa', provenance: 'Repository original-resolution CSV; archive/export chain not independently verified.' },
   sp: { file: 'dataset/two/sp.csv', units: 'Pa', metadata: 'dataset/two/sp.txt' },
-  sst: { file: 'dataset/one/sst.csv', units: 'K', metadata: 'dataset/one/sst.txt' },
 };
 const hash = data => crypto.createHash('sha256').update(data).digest('hex');
 const write = (file, data) => fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
@@ -272,7 +271,7 @@ function runDataset(key, output, epsilon = 0.01 / 0.25) {
 
 if (require.main === module) {
   const [dataset, output, epsilonText] = process.argv.slice(2);
-  if (!dataset || !output) throw new Error('Usage: node --expose-gc full_grid_evaluation.js msl|sp|sst OUTPUT_DIRECTORY [EPSILON_GRID_UNITS]');
+  if (!dataset || !output) throw new Error('Usage: node --expose-gc full_grid_evaluation.js msl|sp OUTPUT_DIRECTORY [EPSILON_GRID_UNITS]');
   const epsilon = epsilonText === undefined ? 0.01 / 0.25 : Number(epsilonText);
   if (!Number.isFinite(epsilon) || epsilon <= 0) throw new Error('Epsilon must be finite and positive');
   runDataset(dataset, path.resolve(output), epsilon);
@@ -280,3 +279,5 @@ if (require.main === module) {
 
 module.exports = { loadGrid, chooseLevels, levelEvents, validateRing, calibrateValidity, shuffled,
   segmentSignature, geometrySignature, runDataset };
+
+// (c) U. F. Onyekwelu, R.A. Rodriges Zalipynis
